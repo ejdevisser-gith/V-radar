@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T12:44:52.932718Z",
-  "partial_run": true,
+  "generated_at": "2026-11-29T12:45:13.488410Z",
+  "partial_run": false,
   "organizations": [
     {
       "name": "Havenbedrijf Rotterdam",
@@ -1205,6 +1205,16 @@
       "new_count": 0
     },
     {
+      "name": "PwC (Energy & Utilities)",
+      "sector": "Advies",
+      "source_url": "https://www.pwc.nl/nl/carriere.html",
+      "checked_at": "2026-11-29T12:44:46.313995Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "9e53e7834c960f0af4c8715e48bde2191ce41c643654461bd410dc0975b26570",
+      "new_count": 0
+    },
+    {
       "name": "VNO-NCW",
       "sector": "Overheid",
       "source_url": "https://www.vno-ncw.nl/vacatures",
@@ -1215,6 +1225,16 @@
       "new_count": 0
     },
     {
+      "name": "Objeqtive Recruitment",
+      "sector": "Recruitment",
+      "source_url": "https://www.objeqtive.nl/vacatures.html",
+      "checked_at": "2026-11-29T12:44:51.880919Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "b5fa1883b79f34fad0e73415a99e86f0c3ecbe30b7b9483684dbfa061d3a2b74",
+      "new_count": 0
+    },
+    {
       "name": "People Select",
       "sector": "Recruitment",
       "source_url": "https://peopleselect.nl/vacatures/",
@@ -1222,6 +1242,179 @@
       "status": "error: kon pagina niet laden (Error)",
       "vacancies": [],
       "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "SCM Executives",
+      "sector": "Recruitment",
+      "source_url": "https://scm-executives.nl/vacatures/",
+      "checked_at": "2026-11-29T12:44:52.206088Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "b286e0f4a7b2a31efb703e9974268d972310253e585424a241b790b4ccef7990",
+      "new_count": 0
+    },
+    {
+      "name": "Logiprof",
+      "sector": "Recruitment",
+      "source_url": "https://www.logiprof.nl/vacatures/",
+      "checked_at": "2026-11-29T12:44:52.931482Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Supply Chain Director",
+          "url": "https://www.logiprof.nl/vacature-supply-chain-coordinator/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "6ee48244e574cdbe800e6119f009f8718cc68a3945430a81c4c82c9f9145f795",
+      "new_count": 0
+    },
+    {
+      "name": "Top of Minds",
+      "sector": "Recruitment",
+      "source_url": "https://topofminds.com/vacatures/",
+      "checked_at": "2026-11-29T12:44:57.596769Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "e57491e6fdd48c97f953d59033756bddf5942d294e32dc15350cc43f5d063a51",
+      "new_count": 0
+    },
+    {
+      "name": "Michael Page",
+      "sector": "Recruitment",
+      "source_url": "https://www.michaelpage.nl/jobs/energy-natural-resources/netherlands",
+      "checked_at": "2026-11-29T12:44:57.670876Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Hoofd Interne Communicatie a.i. - Technische Dienstverlening",
+          "url": "https://www.michaelpage.nl/job-detail/hoofd-interne-communicatie-ai/ref/jn-112026-7155216",
+          "is_new": true
+        }
+      ],
+      "page_hash": "2b50d6b1ad72c64644ea9771786b3dab68e5e9f4ca2b528ca5b4b83158982193",
+      "new_count": 1
+    },
+    {
+      "name": "Brunel Energy",
+      "sector": "Recruitment",
+      "source_url": "https://www.brunel.net/nl-nl/vacatures/energie",
+      "checked_at": "2026-11-29T12:44:57.932965Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "1c6243674a7aabf2aaedfe14d770dec8d059f24a41bc0c6beec37056da816124",
+      "new_count": 0
+    },
+    {
+      "name": "Sterling & Holmes",
+      "sector": "Recruitment",
+      "source_url": "https://www.sterlingholmes.com/vacatures/",
+      "checked_at": "2026-11-29T12:44:59.117800Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "609ee4661db5d9a5cc87f2ed00604dacb8beec9c79bf119b2b71edacb37ab6e8",
+      "new_count": 0
+    },
+    {
+      "name": "NewRoadz",
+      "sector": "Recruitment",
+      "source_url": "https://www.newroadz.nl/vacatures/",
+      "checked_at": "2026-11-29T12:45:01.592041Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "fff36f610cefb1138467ed5838153a9abddf0256a43f99032a969f5142be262c",
+      "new_count": 0
+    },
+    {
+      "name": "Helder Maritiem",
+      "sector": "Recruitment",
+      "source_url": "https://www.heldermaritiem.com/vacatures/",
+      "checked_at": "2026-11-29T12:45:02.844575Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "abd4259107df578acc2809949f0fcb8f2a0e707036eb002076b7bef530831fe3",
+      "new_count": 0
+    },
+    {
+      "name": "Yacht Executive",
+      "sector": "Recruitment",
+      "source_url": "https://www.yacht.nl/vacatures?vakgebied=directie-en-strategie",
+      "checked_at": "2026-11-29T12:45:05.134857Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "23a119e627e391a703535df6e7514f487c6d4eecfd429cfc586efbcefacd5aed",
+      "new_count": 0
+    },
+    {
+      "name": "Korn Ferry",
+      "sector": "Executive Search",
+      "source_url": "https://jobs.candidate.kornferry.com/jobs",
+      "checked_at": "2026-11-29T12:45:05.513423Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "6379ce05de130086d504dbe372feba107647458ba42ccd1e46814415342f5392",
+      "new_count": 0
+    },
+    {
+      "name": "Egon Zehnder",
+      "sector": "Executive Search",
+      "source_url": "https://www.egonzehnder.com/office/amsterdam",
+      "checked_at": "2026-11-29T12:45:06.000595Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "CEO Successions",
+          "url": "https://www.egonzehnder.com/what-we-do/ceo-successions",
+          "is_new": false
+        },
+        {
+          "title": "CEO Search",
+          "url": "https://www.egonzehnder.com/what-we-do/ceo-search",
+          "is_new": false
+        },
+        {
+          "title": "Board Directors & Chairs",
+          "url": "https://www.egonzehnder.com/functions/board-directors-chairs",
+          "is_new": false
+        },
+        {
+          "title": "Chief Executive Officers",
+          "url": "https://www.egonzehnder.com/functions/chief-executive-officers",
+          "is_new": false
+        },
+        {
+          "title": "CFO & Audit Chair",
+          "url": "https://www.egonzehnder.com/functions/cfo-audit-chair",
+          "is_new": false
+        },
+        {
+          "title": "Chief AI, Data & Analytics Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-ai-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Information Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-information-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Information Security Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-information-security-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Product Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-product-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Technology Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-technology-officers",
+          "is_new": false
+        }
+      ],
+      "page_hash": "1f2889a0879507331abd6ef1015d20f0bd63f3ac80510256e125972b0735a307",
       "new_count": 0
     }
   ]
