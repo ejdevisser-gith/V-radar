@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:01:01.230620Z",
+  "generated_at": "2026-12-01T22:01:24.271518Z",
   "partial_run": true,
   "organizations": [
     {
@@ -848,6 +848,174 @@
       "status": "ok",
       "vacancies": [],
       "page_hash": "25166a47478a0f2632a277807edb25605c4e6f81d02414d5b7831761d2f34325",
+      "new_count": 0
+    },
+    {
+      "name": "SADC",
+      "sector": "Infra",
+      "source_url": "https://sadc.nl/over-ons/vacatures/",
+      "checked_at": "2026-12-01T22:00:57.461530Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Directeur Financiën & Bedrijfsvoering (CFO) bij SADC\nFull Time\nBekijk vacature",
+          "url": "https://www.sadc.nl/vacatures/directeur-financien-bedrijfsvoering-cfo-bij-sadc/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "1d040374d0e05fe6130a1c6c0f0735785dca146e544e5ed0564a31a73c51d37a",
+      "new_count": 0
+    },
+    {
+      "name": "BPD",
+      "sector": "Vastgoed",
+      "source_url": "https://www.bpd.nl/over-bpd/werken-bij-bpd",
+      "checked_at": "2026-12-01T22:00:59.317774Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "2ee369a745ccfa0214e09aae040fec747726edb7a75474df0de5255fe1f4a21b",
+      "new_count": 0
+    },
+    {
+      "name": "AM",
+      "sector": "Vastgoed",
+      "source_url": "https://www.am.nl/over-am/werken-bij-am/",
+      "checked_at": "2026-12-01T22:01:00.651627Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "15e733eab29462e6ba2e869e50072cff3dc37b3886b4dc92f09f564de080ee3e",
+      "new_count": 0
+    },
+    {
+      "name": "Blauwhoed",
+      "sector": "Vastgoed",
+      "source_url": "https://blauwhoed.nl/over-ons/werken-bij-blauwhoed",
+      "checked_at": "2026-12-01T22:01:01.229352Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "4dd7954ec0567ae4b66e933e1f144f7fdf5afd5cb6d1e95968aa239b84720ab9",
+      "new_count": 0
+    },
+    {
+      "name": "Heijmans",
+      "sector": "Bouw",
+      "source_url": "https://www.werkenbijheijmans.nl/vacatures",
+      "checked_at": "2026-12-01T22:01:04.396586Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "fbd936126a8036213d1fb1b7bbc5a00dc3b2290d4727cdbf6dd987ef616967db",
+      "new_count": 0
+    },
+    {
+      "name": "BAM Nederland",
+      "sector": "Bouw",
+      "source_url": "https://www.bam.com/nl/werken-bij-bam",
+      "checked_at": "2026-12-01T22:01:05.788106Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Raad van bestuur",
+          "url": "https://www.bam.com/nl/over-bam/bestuur/raad-van-bestuur",
+          "is_new": false
+        }
+      ],
+      "page_hash": "fd0e831f06634832e60639346bbb05b25481d5d1deecacb3d364ee64268dda75",
+      "new_count": 0
+    },
+    {
+      "name": "VolkerWessels",
+      "sector": "Bouw",
+      "source_url": "https://www.volkerwessels.com/nl/werken-bij",
+      "checked_at": "2026-12-01T22:01:06.402923Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "6667e8c69b118366053da1cdb7d0e4f7f1ec7c30a0f978e07fba61b60dd7b299",
+      "new_count": 0
+    },
+    {
+      "name": "Dura Vermeer",
+      "sector": "Bouw",
+      "source_url": "https://www.duravermeer.nl/werken-bij",
+      "checked_at": "2026-12-01T22:01:07.537752Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "96f4fe590ce693503e3632f8dc6edc2a6d4b64450252b93f33b6e738936a4ef3",
+      "new_count": 0
+    },
+    {
+      "name": "Ballast Nedam",
+      "sector": "Bouw",
+      "source_url": "https://www.ballast-nedam.nl/werken-bij",
+      "checked_at": "2026-12-01T22:01:07.656143Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "175922b29cba87ae328e29c1535ab79bf148d7fb328869ef9499f10f3b0d5d4b",
+      "new_count": 0
+    },
+    {
+      "name": "Arcadis",
+      "sector": "Advies",
+      "source_url": "https://www.arcadis.com/nl-nl/carriere",
+      "checked_at": "2026-12-01T22:01:09.295062Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "ab61369dac7c7bfc1fe987a5d1278f8e1657c6a52ef6977ef355300e5b37b668",
+      "new_count": 0
+    },
+    {
+      "name": "Royal HaskoningDHV",
+      "sector": "Advies",
+      "source_url": "https://www.royalhaskoningdhv.com/careers",
+      "checked_at": "2026-12-01T22:01:11.637780Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Principal Mechanical Building Services Engineer\nBirmingham\n\nEngineer Specialists\n\nBuildings",
+          "url": "https://www.haskoning.com/en/careers/vacancies/principal-mechanical-building-services-engineer-4787",
+          "is_new": true
+        }
+      ],
+      "page_hash": "ba813f2b10b8a3b0b13a53f331ddc61dc45a17e3137161166643856756f73d02",
+      "new_count": 1
+    },
+    {
+      "name": "Sweco Nederland",
+      "sector": "Advies",
+      "source_url": "https://www.sweco.nl/werken-bij/",
+      "checked_at": "2026-12-01T22:01:13.312140Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "f76b63a85a5d7d2b79714d34b88909f7c86a57fbcec2437d21a4fe155bc37d0f",
+      "new_count": 0
+    },
+    {
+      "name": "Witteveen+Bos",
+      "sector": "Advies",
+      "source_url": "https://www.witteveenbos.com/nl/werken-bij/",
+      "checked_at": "2026-12-01T22:01:15.021826Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "a37a28b3bf8be5f45ea0713d8fc51399a7f9c02cf871eddb57920658d9544144",
+      "new_count": 0
+    },
+    {
+      "name": "Tauw",
+      "sector": "Advies",
+      "source_url": "https://www.tauw.com/nl/werken-bij-tauw/",
+      "checked_at": "2026-12-01T22:01:15.023802Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "d0effa3a86af21f6a8a13efde8862be414ce2443c793e0891419eac6e070331e",
+      "new_count": 0
+    },
+    {
+      "name": "Antea Group",
+      "sector": "Advies",
+      "source_url": "https://www.anteagroup.nl/nl/werken-bij",
+      "checked_at": "2026-12-01T22:01:19.453669Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "ab9abc82b4ec3673faf9b31a7b4c9d6bbb673a4ad6cb985a1d1334ff2ce7f54a",
       "new_count": 0
     }
   ]
