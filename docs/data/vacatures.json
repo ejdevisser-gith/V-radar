@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T03:15:22.814389Z",
-  "partial_run": true,
+  "generated_at": "2026-12-03T03:15:45.764486Z",
+  "partial_run": false,
   "organizations": [
     {
       "name": "Havenbedrijf Rotterdam",
@@ -1227,6 +1227,16 @@
       "new_count": 0
     },
     {
+      "name": "PwC (Energy & Utilities)",
+      "sector": "Advies",
+      "source_url": "https://www.pwc.nl/nl/carriere.html",
+      "checked_at": "2026-12-03T03:15:16.866391Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "57152bfc01e46b00eb7cb5a117a4d24ac002aee8cb5a5d604b6b1d3438cf25e1",
+      "new_count": 0
+    },
+    {
       "name": "VNO-NCW",
       "sector": "Overheid",
       "source_url": "https://www.vno-ncw.nl/vacatures",
@@ -1237,6 +1247,16 @@
       "new_count": 0
     },
     {
+      "name": "Objeqtive Recruitment",
+      "sector": "Recruitment",
+      "source_url": "https://www.objeqtive.nl/vacatures.html",
+      "checked_at": "2026-12-03T03:15:21.877993Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "8e81367afc74a1c7b5fd7f00149cc3ba97c3febec094943540c01fa74d3425c8",
+      "new_count": 0
+    },
+    {
       "name": "People Select",
       "sector": "Recruitment",
       "source_url": "https://peopleselect.nl/vacatures/",
@@ -1244,6 +1264,250 @@
       "status": "error: kon pagina niet laden (Error)",
       "vacancies": [],
       "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "SCM Executives",
+      "sector": "Recruitment",
+      "source_url": "https://scm-executives.nl/vacatures/",
+      "checked_at": "2026-12-03T03:15:22.789075Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "77a31d1987b517e8ceef8e168864474fb8b0cd248dec8bb1b59f426ddb7fd039",
+      "new_count": 0
+    },
+    {
+      "name": "Logiprof",
+      "sector": "Recruitment",
+      "source_url": "https://www.logiprof.nl/vacatures/",
+      "checked_at": "2026-12-03T03:15:22.813615Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Supply Chain Director",
+          "url": "https://www.logiprof.nl/vacature-supply-chain-coordinator/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "5b356a9e8aff6862937005440940d7e4121117eef4f5b4b8c35d80d3eef0c9c6",
+      "new_count": 0
+    },
+    {
+      "name": "Top of Minds",
+      "sector": "Recruitment",
+      "source_url": "https://topofminds.com/vacatures/",
+      "checked_at": "2026-12-03T03:15:26.623517Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "8f5095e90fb8a1b4fec593d8d2afefbc64c2fd6e6e2324662b06027c8693c34e",
+      "new_count": 0
+    },
+    {
+      "name": "Michael Page",
+      "sector": "Recruitment",
+      "source_url": "https://www.michaelpage.nl/jobs/energy-natural-resources/netherlands",
+      "checked_at": "2026-12-03T03:15:27.171980Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Hoofd Interne Communicatie a.i. - Technische Dienstverlening",
+          "url": "https://www.michaelpage.nl/job-detail/hoofd-interne-communicatie-ai/ref/jn-112026-7155216",
+          "is_new": false
+        }
+      ],
+      "page_hash": "e89818b5ce9ea7c0cb67be4507049f4c99720ca8b4de2061458aca80ab73ba8d",
+      "new_count": 0
+    },
+    {
+      "name": "Brunel Energy",
+      "sector": "Recruitment",
+      "source_url": "https://www.brunel.net/nl-nl/vacatures/energie",
+      "checked_at": "2026-12-03T03:15:29.463958Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "78c485b6f461ac597f1eb31fd545343bc9371aca85b2f62e7d7792f631da6f78",
+      "new_count": 0
+    },
+    {
+      "name": "Sterling & Holmes",
+      "sector": "Recruitment",
+      "source_url": "https://www.sterlingholmes.com/vacatures/",
+      "checked_at": "2026-12-03T03:15:29.967541Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "07dfb01d1866971beacc999a40d78dce3f310467e4b18ecf50608b3d571afb4b",
+      "new_count": 0
+    },
+    {
+      "name": "NewRoadz",
+      "sector": "Recruitment",
+      "source_url": "https://www.newroadz.nl/vacatures/",
+      "checked_at": "2026-12-03T03:15:31.289759Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "0479c1967cb73b5686ef38a03934e61bc2547eec31f076ea85e06f549b43aa68",
+      "new_count": 0
+    },
+    {
+      "name": "Helder Maritiem",
+      "sector": "Recruitment",
+      "source_url": "https://www.heldermaritiem.com/vacatures/",
+      "checked_at": "2026-12-03T03:15:34.354205Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "58bfdd31ef85ec786b112a2daad435f85005533f9191dbba6e08481249b5efe5",
+      "new_count": 0
+    },
+    {
+      "name": "Yacht Executive",
+      "sector": "Recruitment",
+      "source_url": "https://www.yacht.nl/vacatures?vakgebied=directie-en-strategie",
+      "checked_at": "2026-12-03T03:15:35.408418Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "8eb669aac83c93aefd5d1d3c713f14e03789f5decb783e46094b1afe34b2206d",
+      "new_count": 0
+    },
+    {
+      "name": "Korn Ferry",
+      "sector": "Executive Search",
+      "source_url": "https://jobs.candidate.kornferry.com/jobs",
+      "checked_at": "2026-12-03T03:15:36.684358Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Strategic Marketing Director",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-San-Luis-Obispo-California-California/300272399",
+          "is_new": true
+        },
+        {
+          "title": "Boys & Girls Clubs of the Northern Plains, Chief Development Officer",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Brookings-South-Dakota/300272398",
+          "is_new": true
+        },
+        {
+          "title": "President & CEO",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-District-of-Columbia-District-of-Columbia/300272396",
+          "is_new": true
+        },
+        {
+          "title": "Associate Director, Technology Product Management",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Chicago-IL-or-Boston-MA-Illinois/300272392",
+          "is_new": true
+        },
+        {
+          "title": "Semiconductor Industry Leader / Senior Client Partner",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-San-Francisco-California/300225206",
+          "is_new": true
+        },
+        {
+          "title": "Client Partner, Strategic Technology Account",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-San-Francisco-California/300225205",
+          "is_new": true
+        },
+        {
+          "title": "US Sales Director, Engineering & Aftermarket Services",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Remote-North-Carolina/300225204",
+          "is_new": true
+        },
+        {
+          "title": "Business Development Director, BFSI",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Boston-Massachusetts/263613624",
+          "is_new": true
+        },
+        {
+          "title": "Senior Director - Infrastructure",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Oshkosh-Wisconsin/268801277",
+          "is_new": true
+        },
+        {
+          "title": "Chief Legal Officer",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Grand-Rapids-Michigan/300206588",
+          "is_new": true
+        },
+        {
+          "title": "Medical Director of GI & Digestive Health",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Mullica-Hill-New-Jersey/300206587",
+          "is_new": true
+        },
+        {
+          "title": "American Medical Association- Medical Education Center Director II",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Chicago-Illinois/299683697",
+          "is_new": true
+        },
+        {
+          "title": "President & CEO",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-New-Jersey-New-Jersey/299583974",
+          "is_new": true
+        },
+        {
+          "title": "Global Head of Market Development (Sales) - USGBC",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Washington-District-of-Columbia/299206496",
+          "is_new": true
+        }
+      ],
+      "page_hash": "102e374577d91809743de826027b5601f2a3030f8eb28aefa38d7f1792f9ef27",
+      "new_count": 14
+    },
+    {
+      "name": "Egon Zehnder",
+      "sector": "Executive Search",
+      "source_url": "https://www.egonzehnder.com/office/amsterdam",
+      "checked_at": "2026-12-03T03:15:38.109748Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "CEO Successions",
+          "url": "https://www.egonzehnder.com/what-we-do/ceo-successions",
+          "is_new": false
+        },
+        {
+          "title": "CEO Search",
+          "url": "https://www.egonzehnder.com/what-we-do/ceo-search",
+          "is_new": false
+        },
+        {
+          "title": "Board Directors & Chairs",
+          "url": "https://www.egonzehnder.com/functions/board-directors-chairs",
+          "is_new": false
+        },
+        {
+          "title": "Chief Executive Officers",
+          "url": "https://www.egonzehnder.com/functions/chief-executive-officers",
+          "is_new": false
+        },
+        {
+          "title": "CFO & Audit Chair",
+          "url": "https://www.egonzehnder.com/functions/cfo-audit-chair",
+          "is_new": false
+        },
+        {
+          "title": "Chief AI, Data & Analytics Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-ai-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Information Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-information-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Information Security Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-information-security-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Product Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-product-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Technology Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-technology-officers",
+          "is_new": false
+        }
+      ],
+      "page_hash": "519995314798f7470ef9fc6bfbff317712eef9fbf416481d76e5816959d8f132",
       "new_count": 0
     }
   ]
