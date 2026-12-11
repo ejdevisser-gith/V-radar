@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:15:04.054069Z",
+  "generated_at": "2026-12-11T20:15:19.279065Z",
   "partial_run": true,
   "organizations": [
     {
@@ -667,6 +667,26 @@
       "new_count": 0
     },
     {
+      "name": "Metropoolregio Amsterdam (MRA)",
+      "sector": "Overheid",
+      "source_url": "https://metropoolregioamsterdam.nl/vacatures",
+      "checked_at": "2026-12-11T20:15:00.752791Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "ca594f5825e4b750d9c849d8badb5d3608762e571e29ed6b154b2fc3edbc49b6",
+      "new_count": 0
+    },
+    {
+      "name": "Metropoolregio Rotterdam Den Haag (MRDH)",
+      "sector": "Overheid",
+      "source_url": "https://mrdh.nl/vacatures",
+      "checked_at": "2026-12-11T20:15:00.755265Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "f6784c0f5afa2e71ca258a09bc3d2a508ab80cf389c9cd816257d3054cf653bb",
+      "new_count": 0
+    },
+    {
       "name": "Waterschap Amstel, Gooi en Vecht",
       "sector": "Overheid",
       "source_url": "https://www.waterschap-agv.nl/over-ons/werken-bij-ons/",
@@ -674,6 +694,160 @@
       "status": "error: kon pagina niet laden (Error)",
       "vacancies": [],
       "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "Hoogheemraadschap van Delfland",
+      "sector": "Overheid",
+      "source_url": "https://www.hhdelfland.nl/over-ons/werken-bij",
+      "checked_at": "2026-12-11T20:15:01.845160Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "40802a0c5b30caefe9f578abd4c3b9b006da4aa3d809ddb0a89c70792bd4ebd3",
+      "new_count": 0
+    },
+    {
+      "name": "Hoogheemraadschap van Rijnland",
+      "sector": "Overheid",
+      "source_url": "https://www.rijnland.net/over-rijnland/werken-bij-rijnland/",
+      "checked_at": "2026-12-11T20:15:04.052541Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Archief website",
+          "url": "https://www.rijnland.nl/over-rijnland/archieven-en-erfgoed/archieven-en-collecties/archief-website/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "522e1a8a2f9688959352814312e3095e904fcdbd13f4ea6ee05a9d4f693a19fe",
+      "new_count": 0
+    },
+    {
+      "name": "Hoogheemraadschap Schieland & Krimpenerwaard",
+      "sector": "Overheid",
+      "source_url": "https://www.schielandendekrimpenerwaard.nl/werken-bij",
+      "checked_at": "2026-12-11T20:15:05.396809Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Archief",
+          "url": "https://schielandkrimpenerwaard.archiefweb.eu/#archive",
+          "is_new": false
+        }
+      ],
+      "page_hash": "1d3af61e848325ec60d7d46c938dd5e126864d9429ab68e1b879bee2269d6702",
+      "new_count": 0
+    },
+    {
+      "name": "Kansen voor West",
+      "sector": "Overheid",
+      "source_url": "https://www.kansenvoorwest2.nl/nl/",
+      "checked_at": "2026-12-11T20:15:06.602318Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "9aab2ae48beb03c2e6acfec9aeb86a48ba8b7438fb3228d091f32ba2fa8fa020",
+      "new_count": 0
+    },
+    {
+      "name": "TNO (Energy & Transition)",
+      "sector": "Overheid",
+      "source_url": "https://www.tno.nl/nl/over-tno/werken-bij-tno/",
+      "checked_at": "2026-12-11T20:15:06.604804Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "3abb7c8366b4e4e4d3ebf32613adcbad9b1fbc1528e850efeef94c1fc8f91840",
+      "new_count": 0
+    },
+    {
+      "name": "CBS",
+      "sector": "Overheid",
+      "source_url": "https://www.werkenbijhetcbs.nl/vacatures",
+      "checked_at": "2026-12-11T20:15:09.155073Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "3ec052f40c318c12c2226c86163047561f3779c0ad837cbfc41fd5f4452133f9",
+      "new_count": 0
+    },
+    {
+      "name": "Planbureau voor de Leefomgeving (PBL)",
+      "sector": "Overheid",
+      "source_url": "https://www.pbl.nl/over-het-pbl/werken-bij",
+      "checked_at": "2026-12-11T20:15:09.428626Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Archief",
+          "url": "https://www.pbl.nl/over-het-pbl/archief",
+          "is_new": false
+        }
+      ],
+      "page_hash": "ddc5b74370f27f8218a7ecb4362192425c1125394f0632a54dbdbc983b45ce15",
+      "new_count": 0
+    },
+    {
+      "name": "Centraal Planbureau (CPB)",
+      "sector": "Overheid",
+      "source_url": "https://www.cpb.nl/werken-bij",
+      "checked_at": "2026-12-11T20:15:09.569990Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "5aa109a4bebffea8d31e2059285ced1c1473bde3e41f1fd7c0bb63f5f228eedf",
+      "new_count": 0
+    },
+    {
+      "name": "Ministerie van EZK",
+      "sector": "Overheid",
+      "source_url": "https://www.werkenbijdeoverheid.nl/",
+      "checked_at": "2026-12-11T20:15:12.806351Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "31a7a5149bd29b67b1e6bbc9c23e540e11e2d6a5c9cd3ea872426ce584ef958f",
+      "new_count": 0
+    },
+    {
+      "name": "Ministerie van IenW",
+      "sector": "Overheid",
+      "source_url": "https://www.werkenbijdeoverheid.nl/",
+      "checked_at": "2026-12-11T20:15:12.867175Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "4a2467e7f3300083920a66a03b01c1e7cb02956ef40fb85b54aac9da426bea9d",
+      "new_count": 0
+    },
+    {
+      "name": "Schiphol Group",
+      "sector": "Infra",
+      "source_url": "https://www.werkenbijschiphol.nl/",
+      "checked_at": "2026-12-11T20:15:13.058152Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "HR, Legal & Support\nEmma doet alles voor sociale veiligheid\nEmma Keulen | Senior Manager Compliance & Ethics\nLees verder",
+          "url": "https://www.schipholcareers.nl/nieuws/testimonials/de-mens-centraal-schiphol",
+          "is_new": false
+        }
+      ],
+      "page_hash": "f4471f0891657f7c8b26439cb189ec7faa0dd49ef49b4e2c4034901d268683c1",
+      "new_count": 0
+    },
+    {
+      "name": "ProRail",
+      "sector": "Infra",
+      "source_url": "https://www.werkenbijprorail.nl/vacatures",
+      "checked_at": "2026-12-11T20:15:14.625544Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "5b3cf72f2375d663cf9ff57c63f9cb2de8c81d830f2a16dc773c8f64733d6c27",
+      "new_count": 0
+    },
+    {
+      "name": "NS Stations",
+      "sector": "Infra",
+      "source_url": "https://www.werkenbijns.nl/vacatures",
+      "checked_at": "2026-12-11T20:15:15.814953Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "afd8edc6f1f5be12812f00fd5b2c725451b47796ffc0e59c8f25966ee36ff787",
       "new_count": 0
     }
   ]
