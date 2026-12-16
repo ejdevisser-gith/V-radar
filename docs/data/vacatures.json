@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:58:23.551753Z",
+  "generated_at": "2026-12-16T14:58:47.421985Z",
   "partial_run": true,
   "organizations": [
     {
@@ -750,6 +750,16 @@
       "new_count": 0
     },
     {
+      "name": "Kansen voor West",
+      "sector": "Overheid",
+      "source_url": "https://www.kansenvoorwest2.nl/nl/",
+      "checked_at": "2026-12-16T14:58:03.603999Z",
+      "status": "error: kon pagina niet laden (TimeoutError)",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
       "name": "TNO (Energy & Transition)",
       "sector": "Overheid",
       "source_url": "https://www.tno.nl/nl/over-tno/werken-bij-tno/",
@@ -852,6 +862,22 @@
       "new_count": 0
     },
     {
+      "name": "SADC",
+      "sector": "Infra",
+      "source_url": "https://sadc.nl/over-ons/vacatures/",
+      "checked_at": "2026-12-16T14:58:18.601903Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Directeur Financiën & Bedrijfsvoering (CFO) bij SADC\nFull Time\nBekijk vacature",
+          "url": "https://www.sadc.nl/vacatures/directeur-financien-bedrijfsvoering-cfo-bij-sadc/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "29f7e46ab2a72ceeab818649f982853fa7368b100e55032ec8d17ee3ab94aa03",
+      "new_count": 0
+    },
+    {
       "name": "BPD",
       "sector": "Vastgoed",
       "source_url": "https://www.bpd.nl/over-bpd/werken-bij-bpd",
@@ -859,6 +885,154 @@
       "status": "ok",
       "vacancies": [],
       "page_hash": "35e8baedb2e12a4fa3392f9c381289787b9fd63ea6a2d67ecc32d3f88c9221ac",
+      "new_count": 0
+    },
+    {
+      "name": "AM",
+      "sector": "Vastgoed",
+      "source_url": "https://www.am.nl/over-am/werken-bij-am/",
+      "checked_at": "2026-12-16T14:58:19.502777Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "7a31fad0270fa500bd6e4fc3b4713558b3fd29e21300975dac575bf57f97f5a2",
+      "new_count": 0
+    },
+    {
+      "name": "Blauwhoed",
+      "sector": "Vastgoed",
+      "source_url": "https://blauwhoed.nl/over-ons/werken-bij-blauwhoed",
+      "checked_at": "2026-12-16T14:58:23.550800Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "82e0d380f11f4bacba016c107533a32f5cff5636fa874e70451405fea9aeba16",
+      "new_count": 0
+    },
+    {
+      "name": "Heijmans",
+      "sector": "Bouw",
+      "source_url": "https://www.werkenbijheijmans.nl/vacatures",
+      "checked_at": "2026-12-16T14:58:25.328759Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Directeur productie asset management\nRosmalen\nManagement\nInfra\n40 uur\nBekijk vacature",
+          "url": "https://www.werkenbijheijmans.nl/vacatures/directeur-productie-asset-management-rosmalen-v-014692",
+          "is_new": false
+        }
+      ],
+      "page_hash": "ece90dbe5eb5d1eec780845ae0d01448ad8ff44cbef94307b2d1526f26d8fd43",
+      "new_count": 0
+    },
+    {
+      "name": "BAM Nederland",
+      "sector": "Bouw",
+      "source_url": "https://www.bam.com/nl/werken-bij-bam",
+      "checked_at": "2026-12-16T14:58:27.387675Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Raad van bestuur",
+          "url": "https://www.bam.com/nl/over-bam/bestuur/raad-van-bestuur",
+          "is_new": false
+        }
+      ],
+      "page_hash": "64fe96f410cf8f366d04d01c7b37bdef9a26812f6d30c1ccd8e411da4f0284d9",
+      "new_count": 0
+    },
+    {
+      "name": "VolkerWessels",
+      "sector": "Bouw",
+      "source_url": "https://www.volkerwessels.com/nl/werken-bij",
+      "checked_at": "2026-12-16T14:58:28.254335Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "87375d05525efbd792387fdf88ab8f4eff63f54f25a127d8c9ad70b4128e3655",
+      "new_count": 0
+    },
+    {
+      "name": "Dura Vermeer",
+      "sector": "Bouw",
+      "source_url": "https://www.duravermeer.nl/werken-bij",
+      "checked_at": "2026-12-16T14:58:28.894583Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "4f60f78ccd7467b97558b175ff29868c68d90fae07fee8a11c5b27c5ee7afb74",
+      "new_count": 0
+    },
+    {
+      "name": "Ballast Nedam",
+      "sector": "Bouw",
+      "source_url": "https://www.ballast-nedam.nl/werken-bij",
+      "checked_at": "2026-12-16T14:58:29.474578Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "4cda56cdceabd40d04c8b5ce58fd7bad623c99ff28e645495268e8b1ef1f6d90",
+      "new_count": 0
+    },
+    {
+      "name": "Arcadis",
+      "sector": "Advies",
+      "source_url": "https://www.arcadis.com/nl-nl/carriere",
+      "checked_at": "2026-12-16T14:58:31.157614Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "20f167326a2e09251175f4c406f6dd5de201569ed23850733a422393fc0ba0f3",
+      "new_count": 0
+    },
+    {
+      "name": "Royal HaskoningDHV",
+      "sector": "Advies",
+      "source_url": "https://www.royalhaskoningdhv.com/careers",
+      "checked_at": "2026-12-16T14:58:34.434743Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Principal Mechanical Building Services Engineer\nBirmingham\n\nEngineer Specialists\n\nBuildings",
+          "url": "https://www.haskoning.com/en/careers/vacancies/principal-mechanical-building-services-engineer-4787",
+          "is_new": false
+        }
+      ],
+      "page_hash": "ee05beea4e678162d6b6441fd339171babc1d937165c25cce2d8a5128f1290dc",
+      "new_count": 0
+    },
+    {
+      "name": "Sweco Nederland",
+      "sector": "Advies",
+      "source_url": "https://www.sweco.nl/werken-bij/",
+      "checked_at": "2026-12-16T14:58:35.167230Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "acdf9e1e69eb94f49dfd80a2ddda7662c63dd16ef618172017e89b61c45301b3",
+      "new_count": 0
+    },
+    {
+      "name": "Witteveen+Bos",
+      "sector": "Advies",
+      "source_url": "https://www.witteveenbos.com/nl/werken-bij/",
+      "checked_at": "2026-12-16T14:58:36.060430Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "30d2e6946761150693a767bb0329f37e4958461cf098aacaa6ea683be45ddd5a",
+      "new_count": 0
+    },
+    {
+      "name": "CBRE Nederland",
+      "sector": "Vastgoed",
+      "source_url": "https://www.werkenbijcbre.nl/",
+      "checked_at": "2026-12-16T14:58:41.437890Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "743833f4e9fa5ed1d35728902de63f09f755fcd5dab46d7562eb49eccbf64ef6",
+      "new_count": 0
+    },
+    {
+      "name": "JLL Nederland",
+      "sector": "Vastgoed",
+      "source_url": "https://www.jll.nl/nl/carriere",
+      "checked_at": "2026-12-16T14:58:42.936743Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "6dbc80eeafa9a8e10dee73e8b31084c2815b4a0433700ad211eaa0bbb6a80a1c",
       "new_count": 0
     }
   ]
