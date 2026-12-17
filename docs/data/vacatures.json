@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:40:16.007929Z",
+  "generated_at": "2026-12-17T10:40:37.606839Z",
   "partial_run": true,
   "organizations": [
     {
@@ -1027,6 +1027,244 @@
       "status": "ok",
       "vacancies": [],
       "page_hash": "5b66d0bc7c31b195879b7e3c3e1072a711438a4a0786ec7ab2ff777bd0379153",
+      "new_count": 0
+    },
+    {
+      "name": "CBRE Nederland",
+      "sector": "Vastgoed",
+      "source_url": "https://www.werkenbijcbre.nl/",
+      "checked_at": "2026-12-17T10:40:12.184404Z",
+      "status": "error: kon pagina niet laden (TimeoutError)",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "JLL Nederland",
+      "sector": "Vastgoed",
+      "source_url": "https://www.jll.nl/nl/carriere",
+      "checked_at": "2026-12-17T10:40:12.329714Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "ad9a452ffcdd3b86ba0d068411fc9c8bcdb2c19a6e81fd6e6aec84e155b9ba69",
+      "new_count": 0
+    },
+    {
+      "name": "Tata Steel Nederland",
+      "sector": "Industrie",
+      "source_url": "https://www.tatasteeljobs.nl/vacatures",
+      "checked_at": "2026-12-17T10:40:13.239105Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "b2605aca1b564261d9928c4b9682067aa2e764b0d0cef4783f3581051e633274",
+      "new_count": 0
+    },
+    {
+      "name": "ThyssenKrupp Veerhaven",
+      "sector": "Industrie",
+      "source_url": "https://www.thyssenkrupp-veerhaven.com/nl/carriere",
+      "checked_at": "2026-12-17T10:40:16.006540Z",
+      "status": "error: kon pagina niet laden (Error)",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "DHL Supply Chain",
+      "sector": "Logistiek",
+      "source_url": "https://www.werkenbij-dhl.nl/",
+      "checked_at": "2026-12-17T10:40:17.619922Z",
+      "status": "error: kon pagina niet laden (Error)",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "Kuehne + Nagel",
+      "sector": "Logistiek",
+      "source_url": "https://jobs.kuehne-nagel.com/",
+      "checked_at": "2026-12-17T10:40:17.752255Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "ba61aa9c2b5234c14a9d768b4f1db9a1a5048e9744e18f5b0a0ec51ac61e1f1d",
+      "new_count": 0
+    },
+    {
+      "name": "PostNL",
+      "sector": "Logistiek",
+      "source_url": "https://www.werkenbijpostnl.nl/vacatures",
+      "checked_at": "2026-12-17T10:40:19.784628Z",
+      "status": "error: kon pagina niet laden (Error)",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "Roland Berger",
+      "sector": "Advies",
+      "source_url": "https://www.rolandberger.com/en/Join/All-Jobs",
+      "checked_at": "2026-12-17T10:40:20.000562Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Chief of Staff (all genders) – People & Organization",
+          "url": "https://rolandberger.jobs/REF4663L",
+          "is_new": false
+        },
+        {
+          "title": "Chief of Staff / Project Management Officer (all genders)",
+          "url": "https://rolandberger.jobs/REF4644E",
+          "is_new": false
+        },
+        {
+          "title": "Principal- People & Organization",
+          "url": "https://rolandberger.jobs/REF4642C",
+          "is_new": false
+        },
+        {
+          "title": "Partner - Oil & Gas",
+          "url": "https://rolandberger.jobs/REF4614W",
+          "is_new": false
+        },
+        {
+          "title": "Partner - RPT",
+          "url": "https://rolandberger.jobs/REF4606K",
+          "is_new": false
+        },
+        {
+          "title": "Partner – Financial Services",
+          "url": "https://rolandberger.jobs/REF4603C",
+          "is_new": false
+        },
+        {
+          "title": "Principal",
+          "url": "https://rolandberger.jobs/REF3274Y",
+          "is_new": false
+        }
+      ],
+      "page_hash": "8174ed1cb0f08558cc482442d519ead3204dfa16f46d9a05d946d68d625eaeb1",
+      "new_count": 0
+    },
+    {
+      "name": "Berenschot",
+      "sector": "Advies",
+      "source_url": "https://www.werkenbijberenschot.nl/vacatures",
+      "checked_at": "2026-12-17T10:40:20.183644Z",
+      "status": "error: kon pagina niet laden (Error)",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "Ecorys",
+      "sector": "Advies",
+      "source_url": "https://careers.ecorys.com/en/vacancies",
+      "checked_at": "2026-12-17T10:40:20.431538Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Principal Consultant - Green Transition",
+          "url": "https://careers.ecorys.com/en/postings/55793cde-dce1-45c0-9eeb-50b8640c3dd3",
+          "is_new": false
+        },
+        {
+          "title": "Principal Consultant - Green TransitionResilient EconomiesRotterdam, NetherlandsPermanent",
+          "url": "https://careers.ecorys.com/en/postings/55793cde-dce1-45c0-9eeb-50b8640c3dd3",
+          "is_new": false
+        },
+        {
+          "title": "Principal Consultant - Mobiliteit",
+          "url": "https://careers.ecorys.com/en/postings/4deb3569-12e8-42b5-b938-55665234892e",
+          "is_new": false
+        },
+        {
+          "title": "Principal Consultant - MobiliteitTransport and InfrastructureRotterdam, NetherlandsPermanent",
+          "url": "https://careers.ecorys.com/en/postings/4deb3569-12e8-42b5-b938-55665234892e",
+          "is_new": false
+        },
+        {
+          "title": "Principal Consultant / Director - Markets & Industry",
+          "url": "https://careers.ecorys.com/en/postings/97bfa57b-f8cb-4454-8318-09c48821b0f2",
+          "is_new": false
+        },
+        {
+          "title": "Principal Consultant / Director - Markets & IndustryResilient EconomiesRotterdam, NetherlandsPermanent",
+          "url": "https://careers.ecorys.com/en/postings/97bfa57b-f8cb-4454-8318-09c48821b0f2",
+          "is_new": false
+        }
+      ],
+      "page_hash": "50f43217e0c98a4119ddc6ab40cf403d677a15172c3fa117ec2b46a07aa92e66",
+      "new_count": 0
+    },
+    {
+      "name": "Rebel Group",
+      "sector": "Advies",
+      "source_url": "https://www.rebelgroup.com/careers",
+      "checked_at": "2026-12-17T10:40:24.487776Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "2d412d614a748a7da55e05ecffbe6eeb5acf924475f290e667db7fb732f12b4c",
+      "new_count": 0
+    },
+    {
+      "name": "Boer & Croon",
+      "sector": "Advies",
+      "source_url": "https://www.boercroon.nl/carrieres/vacatures/",
+      "checked_at": "2026-12-17T10:40:25.056908Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "CFO Services",
+          "url": "https://www.boercroon.nl/diensten/management-solutions/cfo-services/",
+          "is_new": true
+        },
+        {
+          "title": "Interim CEO/COO community",
+          "url": "https://www.boercroon.nl/interim-ceo-coo-community/",
+          "is_new": true
+        },
+        {
+          "title": "Interim CFO community",
+          "url": "https://www.boercroon.nl/interim-cfo-community/",
+          "is_new": true
+        },
+        {
+          "title": "Werken als Value Partner",
+          "url": "https://www.boercroon.nl/carrieres/werken-bij-boer-croon/value-partner/",
+          "is_new": true
+        }
+      ],
+      "page_hash": "96b9ba822394b3f9a6f5f26404ac281aa70a74577f43425b87ad2a3e29e4e863",
+      "new_count": 4
+    },
+    {
+      "name": "Deloitte (Public/Energy)",
+      "sector": "Advies",
+      "source_url": "https://www.werkenbijdeloitte.nl/",
+      "checked_at": "2026-12-17T10:40:26.325125Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "8249a630d782d7e89a545d10afc0780e76f26dbb085ef753df70e44c3effa131",
+      "new_count": 0
+    },
+    {
+      "name": "VNO-NCW",
+      "sector": "Overheid",
+      "source_url": "https://www.vno-ncw.nl/vacatures",
+      "checked_at": "2026-12-17T10:40:31.247417Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "f3d55924ea6faef8d2037b7b6096c2b7e08a91bec873465e8a7250561497fbfd",
+      "new_count": 0
+    },
+    {
+      "name": "People Select",
+      "sector": "Recruitment",
+      "source_url": "https://peopleselect.nl/vacatures/",
+      "checked_at": "2026-12-17T10:40:35.097046Z",
+      "status": "error: kon pagina niet laden (Error)",
+      "vacancies": [],
+      "page_hash": null,
       "new_count": 0
     }
   ]
