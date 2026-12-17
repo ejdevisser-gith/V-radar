@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:39:52.763667Z",
+  "generated_at": "2026-12-17T10:40:16.007929Z",
   "partial_run": true,
   "organizations": [
     {
@@ -826,6 +826,22 @@
       "new_count": 0
     },
     {
+      "name": "Schiphol Group",
+      "sector": "Infra",
+      "source_url": "https://www.werkenbijschiphol.nl/",
+      "checked_at": "2026-12-17T10:39:42.600028Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "HR, Legal & Support\nEmma doet alles voor sociale veiligheid\nEmma Keulen | Senior Manager Compliance & Ethics\nLees verder",
+          "url": "https://www.schipholcareers.nl/nieuws/testimonials/de-mens-centraal-schiphol",
+          "is_new": false
+        }
+      ],
+      "page_hash": "7e59482b760751181481b4c6c7d9e892b17685b0093310107263c22d414b6fb5",
+      "new_count": 0
+    },
+    {
       "name": "ProRail",
       "sector": "Infra",
       "source_url": "https://www.werkenbijprorail.nl/vacatures",
@@ -846,6 +862,22 @@
       "new_count": 0
     },
     {
+      "name": "SADC",
+      "sector": "Infra",
+      "source_url": "https://sadc.nl/over-ons/vacatures/",
+      "checked_at": "2026-12-17T10:39:45.526105Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Directeur Financiën & Bedrijfsvoering (CFO) bij SADC\nFull Time\nBekijk vacature",
+          "url": "https://www.sadc.nl/vacatures/directeur-financien-bedrijfsvoering-cfo-bij-sadc/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "de5a9ea6f7de90f571c1023cfa32f783abdbd93d7a30792cf8bd3ad082f2697b",
+      "new_count": 0
+    },
+    {
       "name": "BPD",
       "sector": "Vastgoed",
       "source_url": "https://www.bpd.nl/over-bpd/werken-bij-bpd",
@@ -853,6 +885,148 @@
       "status": "ok",
       "vacancies": [],
       "page_hash": "54ee69d522b1b6a8c939f308fa66bdbcaeba45ced0092145e37dc52d999d6b91",
+      "new_count": 0
+    },
+    {
+      "name": "AM",
+      "sector": "Vastgoed",
+      "source_url": "https://www.am.nl/over-am/werken-bij-am/",
+      "checked_at": "2026-12-17T10:39:47.385629Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "02dc45244c0591e651c977dc1a9c08a370be221eef578ae806c4eb8d68aa0ca9",
+      "new_count": 0
+    },
+    {
+      "name": "Blauwhoed",
+      "sector": "Vastgoed",
+      "source_url": "https://blauwhoed.nl/over-ons/werken-bij-blauwhoed",
+      "checked_at": "2026-12-17T10:39:52.762326Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "0e28b25b7c05ff33b6a234edc337fb4bb2dd0edfb8beed47d93fd80aa36ac82d",
+      "new_count": 0
+    },
+    {
+      "name": "Heijmans",
+      "sector": "Bouw",
+      "source_url": "https://www.werkenbijheijmans.nl/vacatures",
+      "checked_at": "2026-12-17T10:39:54.271019Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "be835d810b8552a504d9f5b7b446c73717802928c60f4f414bac998ce9943d90",
+      "new_count": 0
+    },
+    {
+      "name": "BAM Nederland",
+      "sector": "Bouw",
+      "source_url": "https://www.bam.com/nl/werken-bij-bam",
+      "checked_at": "2026-12-17T10:39:54.275024Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Raad van bestuur",
+          "url": "https://www.bam.com/nl/over-bam/bestuur/raad-van-bestuur",
+          "is_new": false
+        }
+      ],
+      "page_hash": "7f2304bf43702a0c995678eaa056dc727ff5e9006c3c07a381702b3e3f0dc7ce",
+      "new_count": 0
+    },
+    {
+      "name": "VolkerWessels",
+      "sector": "Bouw",
+      "source_url": "https://www.volkerwessels.com/nl/werken-bij",
+      "checked_at": "2026-12-17T10:39:57.674102Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "258ec7a5c630ca5462c2d339383f2bc774145ff5422fe21d7a45e181e9b468cd",
+      "new_count": 0
+    },
+    {
+      "name": "Dura Vermeer",
+      "sector": "Bouw",
+      "source_url": "https://www.duravermeer.nl/werken-bij",
+      "checked_at": "2026-12-17T10:39:58.553616Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "1c6b5e69d854567bbdabfc6eb3342a00b6e77b21a97d317f39bc1abb3ae51b94",
+      "new_count": 0
+    },
+    {
+      "name": "Ballast Nedam",
+      "sector": "Bouw",
+      "source_url": "https://www.ballast-nedam.nl/werken-bij",
+      "checked_at": "2026-12-17T10:39:58.560350Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "3f082c18d1bdf8df3b10c152f8c5500febff4120699d1936758e86e22c5f1401",
+      "new_count": 0
+    },
+    {
+      "name": "Arcadis",
+      "sector": "Advies",
+      "source_url": "https://www.arcadis.com/nl-nl/carriere",
+      "checked_at": "2026-12-17T10:39:58.571882Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "0044bb45b894700e2543600cecca4d0d746afc5b3b68cd6d22cd5e406b42d782",
+      "new_count": 0
+    },
+    {
+      "name": "Royal HaskoningDHV",
+      "sector": "Advies",
+      "source_url": "https://www.royalhaskoningdhv.com/careers",
+      "checked_at": "2026-12-17T10:40:03.338436Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Principal Mechanical Building Services Engineer\nBirmingham\n\nEngineer Specialists\n\nBuildings",
+          "url": "https://www.haskoning.com/en/careers/vacancies/principal-mechanical-building-services-engineer-4787",
+          "is_new": false
+        }
+      ],
+      "page_hash": "594b87f21fd2214bbf5fd38ebb6d11ee15050514610828fb231841e2c7e8cf1a",
+      "new_count": 0
+    },
+    {
+      "name": "Sweco Nederland",
+      "sector": "Advies",
+      "source_url": "https://www.sweco.nl/werken-bij/",
+      "checked_at": "2026-12-17T10:40:04.297800Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "68e19a41cf8e7d752e1c7ac720dd22d62276b870188a475004af8464df5733fe",
+      "new_count": 0
+    },
+    {
+      "name": "Witteveen+Bos",
+      "sector": "Advies",
+      "source_url": "https://www.witteveenbos.com/nl/werken-bij/",
+      "checked_at": "2026-12-17T10:40:05.024265Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "4a4deaf262895770c5750abd7b42063242064cae54d427b3da94edd822b22190",
+      "new_count": 0
+    },
+    {
+      "name": "Tauw",
+      "sector": "Advies",
+      "source_url": "https://www.tauw.com/nl/werken-bij-tauw/",
+      "checked_at": "2026-12-17T10:40:06.816846Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "12b63235a11660c549d02f1a32031f679de739dba8950b9d8b4b48b729178569",
+      "new_count": 0
+    },
+    {
+      "name": "Antea Group",
+      "sector": "Advies",
+      "source_url": "https://www.anteagroup.nl/nl/werken-bij",
+      "checked_at": "2026-12-17T10:40:11.149236Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "5b66d0bc7c31b195879b7e3c3e1072a711438a4a0786ec7ab2ff777bd0379153",
       "new_count": 0
     }
   ]
