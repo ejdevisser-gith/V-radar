@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-20T09:49:26.531630Z",
-  "partial_run": false,
+  "generated_at": "2026-12-21T11:16:20.565803Z",
+  "partial_run": true,
   "organizations": [
     {
       "name": "Havenbedrijf Rotterdam",
       "sector": "Havens",
       "source_url": "https://werkenbij.portofrotterdam.com/",
-      "checked_at": "2026-12-20T09:46:56.208346Z",
+      "checked_at": "2026-12-21T11:15:57.793349Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "d3ffeb6f8652d5be1edbca32c8a49c48a6f586bbd262087234536ec6f809ccd9",
+      "page_hash": "99b6949bdc94f6ff0c3afb93ab97898d87cf9df209b8a4b5244e2728e896ecdd",
       "new_count": 0
     },
     {
       "name": "Havenbedrijf Amsterdam",
       "sector": "Havens",
       "source_url": "https://www.portofamsterdam.com/nl/over-de-haven/werken-bij",
-      "checked_at": "2026-12-20T09:46:56.211787Z",
+      "checked_at": "2026-12-21T11:15:57.794366Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "8aed56850e5ff5d4ee0ee6b0800b6faf0d45c11784b187b5376de674338010e0",
+      "page_hash": "6368fb24fb8f821984ea730625d675e4ec3f3853b9df068defa4953a18e63281",
       "new_count": 0
     },
     {
       "name": "North Sea Port",
       "sector": "Havens",
       "source_url": "https://www.northseaport.com/vacatures",
-      "checked_at": "2026-12-20T09:46:56.216969Z",
-      "status": "ok",
+      "checked_at": "2026-12-21T11:15:57.798708Z",
+      "status": "error: kon pagina niet laden (TimeoutError)",
       "vacancies": [],
-      "page_hash": "d4928267b34d717ef63ea2901735652bf0ac97c979e8ff810f698fa24181d6da",
+      "page_hash": null,
       "new_count": 0
     },
     {
       "name": "Havenbedrijf Moerdijk",
       "sector": "Havens",
       "source_url": "https://www.portofmoerdijk.nl/nieuws/vacatures",
-      "checked_at": "2026-12-20T09:46:56.218451Z",
+      "checked_at": "2026-12-21T11:15:57.799623Z",
       "status": "ok",
       "vacancies": [],
       "page_hash": "71090ef1b82cbb5a2390cbafa8d7ea0a67467be1da33c1efb96781a970b74d9a",
@@ -46,1439 +46,110 @@
       "name": "Vopak",
       "sector": "Havens",
       "source_url": "https://www.vopak.com/careers",
-      "checked_at": "2026-12-20T09:46:58.995264Z",
+      "checked_at": "2026-12-21T11:16:00.393463Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "5d6391c2c283d0e361078101642832e89a53dfc0e35bf4d422c09f3b78f249ad",
+      "page_hash": "86fcc80dd35eb41cbd86cf873b716085b10d28de53a52ecccb350823f8f971a5",
       "new_count": 0
     },
     {
       "name": "HES International",
       "sector": "Havens",
       "source_url": "https://werkenbijhes.eu/nl/home",
-      "checked_at": "2026-12-20T09:47:00.155955Z",
+      "checked_at": "2026-12-21T11:16:01.446786Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "35306102559121103169dd1d0d6611d22961d39c3b90339aa026400b97fa7de6",
+      "page_hash": "bcd1395e709ff80c9434b67b391b48531312c085ec3058ca74bc4c85edc49746",
       "new_count": 0
     },
     {
       "name": "ECT (Hutchison Ports)",
       "sector": "Havens",
       "source_url": "https://www.ect.nl/nl/vacatures",
-      "checked_at": "2026-12-20T09:47:00.445683Z",
+      "checked_at": "2026-12-21T11:16:01.586350Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "d9b7156654b2c1ed923aa9c34fa687aed3c778b1098c794ebb4ac7d4149c66f7",
+      "page_hash": "ce37d923400f576e9ca1bca235a07128488cebaf7a28d2e3555056dfd3de835d",
       "new_count": 0
     },
     {
       "name": "Advario",
       "sector": "Havens",
       "source_url": "https://advario.com/careers",
-      "checked_at": "2026-12-20T09:47:00.766796Z",
+      "checked_at": "2026-12-21T11:16:03.235888Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "0788568d8f10be5506a9072d22b0699c763f37446e36e73e8dfa457def17df74",
+      "page_hash": "8b050743822df15c8fc3be2c8067c11afee15fc010595d38077a6874c179559f",
       "new_count": 0
     },
     {
       "name": "Port of Den Helder",
       "sector": "Havens",
       "source_url": "https://www.portofdenhelder.eu/nl/vacatures",
-      "checked_at": "2026-12-20T09:47:01.970946Z",
+      "checked_at": "2026-12-21T11:16:05.870235Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "db6f87153ea761263f17c05987f5bfbce675b01c58f645cbf058e57511d357a4",
+      "page_hash": "208d15c12b429f9b31963cc5e7846e32718675aba9f3c78a802230672e487bbd",
       "new_count": 0
     },
     {
       "name": "Boskalis",
       "sector": "Maritiem",
       "source_url": "https://careers.boskalis.com/",
-      "checked_at": "2026-12-20T09:47:05.498735Z",
+      "checked_at": "2026-12-21T11:16:07.631593Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "6f266d848e8512dc1cbf06a0d3992131fdc33274c4e585ec3fbb114c27f85f65",
+      "page_hash": "4f75de307ddaa2feb8819caa08ca25fdedc28880c2598f1bf0011b156cdd96d4",
       "new_count": 0
     },
     {
       "name": "Van Oord",
       "sector": "Maritiem",
       "source_url": "https://www.vanoord.com/careers",
-      "checked_at": "2026-12-20T09:47:05.637029Z",
+      "checked_at": "2026-12-21T11:16:10.323453Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "97b4745b2cd4088b9137d7534c25a3b676d7c65c1de889be62050d95274f290d",
+      "page_hash": "e10dea566191255e555b3478517962c6868a0d6efd60e82ad76f770cca3ce241",
       "new_count": 0
     },
     {
       "name": "Damen Shipyards",
       "sector": "Maritiem",
       "source_url": "https://career.damen.com/",
-      "checked_at": "2026-12-20T09:47:07.593716Z",
+      "checked_at": "2026-12-21T11:16:12.300355Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "6777ed208dd3cf76c9d4fa66946c7b9e4cf958a31b4a5dbb2bca69c6d8acca17",
+      "page_hash": "05614fdceec193dac8bb1b47a7425960cd101bcc57304e24bf5973013e9bbeed",
       "new_count": 0
     },
     {
       "name": "Kotug International",
       "sector": "Maritiem",
       "source_url": "https://www.kotug.com/careers/",
-      "checked_at": "2026-12-20T09:47:08.178885Z",
+      "checked_at": "2026-12-21T11:16:12.495418Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "c1b0e6993aaf6bf0fadbffd1c0ae26d855ed644fe5afeb80832e67e8ae1660e2",
+      "page_hash": "373729f976bf22e4db1fb628a990ad5ebebf2da1e215a786796e3d22442d32d0",
       "new_count": 0
     },
     {
       "name": "Spliethoff Group",
       "sector": "Maritiem",
       "source_url": "https://www.spliethoff.com/careers",
-      "checked_at": "2026-12-20T09:47:10.668432Z",
+      "checked_at": "2026-12-21T11:16:15.524319Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "f4e94a8f9b20eb5e9db36b5278e2ad14a2345975ee72bb2057865f9f0a7ec3f4",
+      "page_hash": "fb019d81e0c02729f4c13beb3c0b4846f6d90cbda300a8c9061cfcf743d6e88d",
       "new_count": 0
     },
     {
       "name": "Wagenborg",
       "sector": "Maritiem",
       "source_url": "https://www.wagenborg.com/careers",
-      "checked_at": "2026-12-20T09:47:10.821499Z",
+      "checked_at": "2026-12-21T11:16:16.451287Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "f68e7740e8e8b262f98f8d79be1dd3e007e75c29f65da49581191cbfb493631a",
-      "new_count": 0
-    },
-    {
-      "name": "DFDS Seaways",
-      "sector": "Maritiem",
-      "source_url": "https://www.dfds.com/en/about/jobs",
-      "checked_at": "2026-12-20T09:47:12.727679Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "61c5f05a13f1629343976f9e7b08baa89ad1f80c0d4e19f110db3c376828d44e",
-      "new_count": 0
-    },
-    {
-      "name": "Samskip",
-      "sector": "Maritiem",
-      "source_url": "https://www.samskip.com/careers/",
-      "checked_at": "2026-12-20T09:47:13.341791Z",
-      "status": "warning: pagina leeg of geblokkeerd (mogelijk bot-detectie)",
-      "vacancies": [],
-      "page_hash": "b5368cc5ef063c60489b951e65d8adc5b0690d930d3ed7eb1b080cf0087ba15f",
-      "new_count": 0
-    },
-    {
-      "name": "C. Steinweg Group",
-      "sector": "Maritiem",
-      "source_url": "https://www.steinweg.com/careers/",
-      "checked_at": "2026-12-20T09:47:13.819781Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "c7d900d6abc6126f50a284257537fcd94c376bb64b5b53cf7f8df3417b2f3719",
-      "new_count": 0
-    },
-    {
-      "name": "Verbrugge Terminals",
-      "sector": "Maritiem",
-      "source_url": "https://www.verbruggeinternational.com/nl/werken-bij",
-      "checked_at": "2026-12-20T09:47:15.164076Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "f9d3572169367cd9c513537a6e66387d2601be94c9c8fcc634744dd402fe5af1",
-      "new_count": 0
-    },
-    {
-      "name": "Zeehaven IJmuiden",
-      "sector": "Maritiem",
-      "source_url": "https://www.zeehaven.nl/nl/over-ons/vacatures/",
-      "checked_at": "2026-12-20T09:47:17.605304Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Algemeen Directeur Zeehaven zwaait af",
-          "url": "https://zeehaven.nl/algemeen-directeur-zeehaven-zwaait-af/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "cb092f1e0c61316bd997a2fbeca6064d70e1086f988022d8aaedac4d26c0cec8",
-      "new_count": 0
-    },
-    {
-      "name": "Gasunie",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijgasunie.nl/vacatures",
-      "checked_at": "2026-12-20T09:47:18.197297Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "e059b0176050e403f4bf6b80fa39499d9cb41245d576d3b8da88bdfcfeb2b2f0",
-      "new_count": 0
-    },
-    {
-      "name": "TenneT",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijtennet.nl/vacatures",
-      "checked_at": "2026-12-20T09:47:18.509614Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "16a209101f383298bcd453c66ea0cc9fd0bcd9ae545945248319b1b57e15c3f8",
-      "new_count": 0
-    },
-    {
-      "name": "Alliander",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijalliander.com/vacatures",
-      "checked_at": "2026-12-20T09:47:20.554787Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "65ebcbda86f5ce4de354b34c805728b969bb2256e81f794cd443a220edb9841d",
-      "new_count": 0
-    },
-    {
-      "name": "Stedin",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijstedin.net/vacatures",
-      "checked_at": "2026-12-20T09:47:25.123440Z",
-      "status": "warning: pagina leeg of geblokkeerd (mogelijk bot-detectie)",
-      "vacancies": [],
-      "page_hash": "389fc4c844d2da787de0510df7eae76e684d813ba10a820196b53da76bf9ef41",
-      "new_count": 0
-    },
-    {
-      "name": "Eneco",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijeneco.nl/vacatures",
-      "checked_at": "2026-12-20T09:47:25.149658Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "CTO Office & Partner Management",
-          "url": "https://www.werkenbijeneco.nl/tech/cto-office-and-partner-management",
-          "is_new": false
-        },
-        {
-          "title": "Senior Manager Delivery & Billing - Microsoft D365 F&O\nEneco - Regio Rotterdam\n32 - 40 uur\nEnterprise IT Solutions, Tech\nBekijk vacature",
-          "url": "https://www.werkenbijeneco.nl/vacatures/senior-manager-delivery-billing-microsoft-d365-f-o-3117",
-          "is_new": false
-        }
-      ],
-      "page_hash": "7c0b9313f3d35c0d31ee9c4bbef68ef6a0188cb9c33b5006b83f726636879c88",
-      "new_count": 0
-    },
-    {
-      "name": "Vattenfall Nederland",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijvattenfall.nl/vacatures",
-      "checked_at": "2026-12-20T09:47:25.620752Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "RWE Nederland",
-      "sector": "Energie",
-      "source_url": "https://www.rwe.com/en/careers-and-jobs/",
-      "checked_at": "2026-12-20T09:47:25.759204Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Contact and service\n\nFind the right contact partner\n\nAll contact partners",
-          "url": "https://www.rwe.com/en/contact-services/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "e0fac70e090dbedd0d44367fa2869f55ea72972adcea259ab8ee55dfcc790a4c",
-      "new_count": 0
-    },
-    {
-      "name": "Uniper Benelux",
-      "sector": "Energie",
-      "source_url": "https://www.uniper.energy/nederland/carriere",
-      "checked_at": "2026-12-20T09:47:26.792397Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "0abcc9c872ddddbd88e21a573acf68aec39667a2ed69ba631834003844e97d6a",
-      "new_count": 0
-    },
-    {
-      "name": "Shell Nederland",
-      "sector": "Energie",
-      "source_url": "https://www.shell.nl/careers.html",
-      "checked_at": "2026-12-20T09:47:27.712630Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Direct naar de hoofd inhoud",
-          "url": "https://www.shell.nl/over-ons/carrieres.html#main",
-          "is_new": false
-        }
-      ],
-      "page_hash": "b562f6a23557225fc2a734fa5f19b824859b5607f4d4c181bc9e92b35741da9a",
-      "new_count": 0
-    },
-    {
-      "name": "BP Nederland",
-      "sector": "Energie",
-      "source_url": "https://www.bp.com/nl_nl/netherlands/home/werken-bij-bp.html",
-      "checked_at": "2026-12-20T09:47:28.491261Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "146b6cb0615f4d65e68c4f4426fd8d4293fac8ea331f9f3f3b080c2e88c58b0d",
-      "new_count": 0
-    },
-    {
-      "name": "ExxonMobil Rotterdam",
-      "sector": "Energie",
-      "source_url": "https://jobs.exxonmobil.com/",
-      "checked_at": "2026-12-20T09:47:30.398531Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "9fce4c9a9c5c0e7c38ea73cb62412a7b43b6dec9f90fe8550579cc28203ff8e0",
-      "new_count": 0
-    },
-    {
-      "name": "Energie Beheer Nederland (EBN)",
-      "sector": "Energie",
-      "source_url": "https://www.ebn.nl/werken-bij-ebn/",
-      "checked_at": "2026-12-20T09:47:30.963702Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "d556d446513214f03979591c0ce54598c37465c7838d63f4228f3d994fd66bfb",
-      "new_count": 0
-    },
-    {
-      "name": "Invest-NL",
-      "sector": "Energie",
-      "source_url": "https://www.invest-nl.nl/werken-bij",
-      "checked_at": "2026-12-20T09:47:31.405578Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "64327c3bc3c2ede201fc00c549763fab3b1e0bf8472997c3484d111f5274f81d",
-      "new_count": 0
-    },
-    {
-      "name": "Orsted Nederland",
-      "sector": "Energie",
-      "source_url": "https://orsted.nl/over-ons/carriere",
-      "checked_at": "2026-12-20T09:47:31.406755Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "https://policies.google.com/technologies/partner-sites?hl=en",
-          "url": "https://policies.google.com/technologies/partner-sites?hl=en",
-          "is_new": false
-        }
-      ],
-      "page_hash": "cba71291746e41d5b6028da28e8bec839e4a454291b7a9db7295a2d7f7f2bf20",
-      "new_count": 0
-    },
-    {
-      "name": "TotalEnergies",
-      "sector": "Energie",
-      "source_url": "https://services.totalenergies.nl/over-ons/werken-bij",
-      "checked_at": "2026-12-20T09:47:34.422282Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "c9f4d60c2eaf527241c8b77eb908a79f99abd07b73abd82d494b6e6451c23565",
-      "new_count": 0
-    },
-    {
-      "name": "Neptune Energy",
-      "sector": "Energie",
-      "source_url": "https://www.neptuneenergy.com/careers",
-      "checked_at": "2026-12-20T09:47:34.848292Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "GasTerra",
-      "sector": "Energie",
-      "source_url": "https://www.gasterra.nl/over-ons/werken-bij-gasterra",
-      "checked_at": "2026-12-20T09:47:35.005351Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "fb9082a89b27bf5e775e5910dbf8a9292db91cee7564253b04fead9047d54e94",
-      "new_count": 0
-    },
-    {
-      "name": "HVC",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijhvc.nl/",
-      "checked_at": "2026-12-20T09:47:36.260156Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "27ab9a98c51207173051052318eeea37f99f6bba93382a6da510886a81f65351",
-      "new_count": 0
-    },
-    {
-      "name": "Nobian",
-      "sector": "Energie",
-      "source_url": "https://www.nobian.com/careers",
-      "checked_at": "2026-12-20T09:47:36.639786Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "9579d22ceefc5ab1783cfa583e820a1a8d57c6ea7ecc3663c79b0f24a0222d27",
-      "new_count": 0
-    },
-    {
-      "name": "Nouryon",
-      "sector": "Energie",
-      "source_url": "https://www.nouryon.com/careers/",
-      "checked_at": "2026-12-20T09:47:38.487089Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Board of directors",
-          "url": "https://www.nouryon.com/about/board-of-directors/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "1a38b600947703be5b7dcd16fc405ba6fe9f2dee9cc1206d3b6c524aad60a97e",
-      "new_count": 0
-    },
-    {
-      "name": "Air Liquide",
-      "sector": "Energie",
-      "source_url": "https://www.airliquide.com/careers",
-      "checked_at": "2026-12-20T09:47:39.613017Z",
-      "status": "warning: pagina leeg of geblokkeerd (mogelijk bot-detectie)",
-      "vacancies": [],
-      "page_hash": "84f85d0304172f85a2a1c96033b74754ae53eb7ec407f89198862487243088b0",
-      "new_count": 0
-    },
-    {
-      "name": "Air Products",
-      "sector": "Energie",
-      "source_url": "https://www.airproducts.com/careers",
-      "checked_at": "2026-12-20T09:47:40.299085Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "712ba9e0e32cc9d5a75de5ecd1ca2d0360e18cfe2b5dd5cbcbb552ab1ec37f5f",
-      "new_count": 0
-    },
-    {
-      "name": "LyondellBasell",
-      "sector": "Energie",
-      "source_url": "https://www.lyondellbasell.com/en/careers/",
-      "checked_at": "2026-12-20T09:47:41.795376Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "526a99fd669f7de518693768b8499a994ecd18dc611f53058d0f8dd7defd4670",
-      "new_count": 0
-    },
-    {
-      "name": "OCI Global",
-      "sector": "Energie",
-      "source_url": "https://www.oci-global.com/careers/",
-      "checked_at": "2026-12-20T09:47:42.038488Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "32477b807defee0ebf68de939ad3bc29ff3e5b4cc31a2d3457a7ddd324fb2c50",
-      "new_count": 0
-    },
-    {
-      "name": "Neste",
-      "sector": "Energie",
-      "source_url": "https://www.neste.com/about-neste/careers",
-      "checked_at": "2026-12-20T09:47:42.226632Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "270704aace3e155b2c78a82e3246ca3679522a6baa81422ea811c6c66f38112c",
-      "new_count": 0
-    },
-    {
-      "name": "Gunvor",
-      "sector": "Energie",
-      "source_url": "https://gunvorgroup.com/careers/",
-      "checked_at": "2026-12-20T09:47:42.263692Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "cd98cd16dbff12ab393ec04dab749c61d89563f0553bd56817151cc8bf8635c3",
-      "new_count": 0
-    },
-    {
-      "name": "Vitol",
-      "sector": "Energie",
-      "source_url": "https://www.vitol.com/careers/",
-      "checked_at": "2026-12-20T09:47:45.896330Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "ec452b8af1e5f03178d14af282d1dc40ab4da154eb4a2c55691347d3a132e31d",
-      "new_count": 0
-    },
-    {
-      "name": "Trafigura",
-      "sector": "Energie",
-      "source_url": "https://www.trafigura.com/careers/",
-      "checked_at": "2026-12-20T09:47:46.140484Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Trafigura appoints Helio Cumbi as Executive Director, Mozambique",
-          "url": "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-appoints-helio-cumbi-as-executive-director-mozambique/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "d090801068828bdf750ebf6aaaf1f7bb60cb15589e6b69685570133e8c032f0e",
-      "new_count": 0
-    },
-    {
-      "name": "Provincie Noord-Holland",
-      "sector": "Overheid",
-      "source_url": "https://www.noord-holland.nl/Werken_bij",
-      "checked_at": "2026-12-20T09:47:46.314431Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "ff08b601934eb6efcfe84cf1b2c277edbffd39842d167c3da48b09c569077bd8",
-      "new_count": 0
-    },
-    {
-      "name": "Provincie Zuid-Holland",
-      "sector": "Overheid",
-      "source_url": "https://www.zuid-holland.nl/over-ons/werken-bij",
-      "checked_at": "2026-12-20T09:47:49.371897Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Provinciaal archief",
-          "url": "https://www.zuid-holland.nl/actueel/provinciaal-archief/",
-          "is_new": false
-        },
-        {
-          "title": "Archief website\n(opent in nieuw venster)",
-          "url": "https://zuidholland.archiefweb.eu/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "07920c5fbb1e2ed5be3b13520f9d553ada392b27f2a8e4a065e77f71e6758ce9",
-      "new_count": 0
-    },
-    {
-      "name": "Rijkswaterstaat",
-      "sector": "Overheid",
-      "source_url": "https://werkenbij.rijkswaterstaat.nl/vacatures",
-      "checked_at": "2026-12-20T09:47:50.243791Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "913deafef2cc64702033195237a182ab3f649f2a6ee237f02088df5ed6a327a9",
-      "new_count": 0
-    },
-    {
-      "name": "Rijksvastgoedbedrijf",
-      "sector": "Overheid",
-      "source_url": "https://www.biedt-ruimte.nl/vacatures",
-      "checked_at": "2026-12-20T09:47:50.967163Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "InnovationQuarter (ROM)",
-      "sector": "Overheid",
-      "source_url": "https://www.innovationquarter.nl/werken-bij/",
-      "checked_at": "2026-12-20T09:47:51.091610Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "2985b32d167a49634beaf7960ef300bd6a284187d936baa2566ab37bf02cac0b",
-      "new_count": 0
-    },
-    {
-      "name": "ROM InWest",
-      "sector": "Overheid",
-      "source_url": "https://rominwest.nl/over-ons/vacatures/",
-      "checked_at": "2026-12-20T09:47:51.460116Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "07bf00af6bbd99b78680bfc16170552f9bfa536a6fc123a5dcd2e51afb5d1f29",
-      "new_count": 0
-    },
-    {
-      "name": "ROM Utrecht Region",
-      "sector": "Overheid",
-      "source_url": "https://www.romutrechtregion.nl/over-ons/vacatures/",
-      "checked_at": "2026-12-20T09:47:54.553687Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "a49f46c36cd704d79294dcf3f0ac7c33d54a54623b3f75d86f4e8de2e117032b",
-      "new_count": 0
-    },
-    {
-      "name": "Gemeente Rotterdam (Stadsontwikkeling)",
-      "sector": "Overheid",
-      "source_url": "https://www.werkenvoorrotterdam.nl/vacatures",
-      "checked_at": "2026-12-20T09:47:54.925771Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "f4318089f8fab4f39c7333438032a3cb4b7180926b6535cd8f56dba0752ecbd4",
-      "new_count": 0
-    },
-    {
-      "name": "Gemeente Amsterdam (Grond & Ontwikkeling)",
-      "sector": "Overheid",
-      "source_url": "https://werkenbij.amsterdam.nl/vacatures",
-      "checked_at": "2026-12-20T09:47:55.527363Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Meer informatie over de vacature Financieel Business Partner",
-          "url": "https://werkenbij.amsterdam.nl/vacatures/financieel-business-partner-bd9ba0ff-2bd8-45fb-87ec-b1977c72dcc9",
-          "is_new": false
-        },
-        {
-          "title": "Financieel Business Partner",
-          "url": "https://werkenbij.amsterdam.nl/vacatures/financieel-business-partner-bd9ba0ff-2bd8-45fb-87ec-b1977c72dcc9",
-          "is_new": false
-        },
-        {
-          "title": "Meer informatie\nover de vacature Financieel Business Partner",
-          "url": "https://werkenbij.amsterdam.nl/vacatures/financieel-business-partner-bd9ba0ff-2bd8-45fb-87ec-b1977c72dcc9",
-          "is_new": false
-        }
-      ],
-      "page_hash": "9edfb9ca1d084cca02fb17d06f5bb6db8bf355ee116fa23810cec8a4ebe82b26",
-      "new_count": 0
-    },
-    {
-      "name": "Gemeente Den Haag",
-      "sector": "Overheid",
-      "source_url": "https://www.werkenbijdenhaag.nl/vacatures",
-      "checked_at": "2026-12-20T09:48:00.751562Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Gemeente Utrecht",
-      "sector": "Overheid",
-      "source_url": "https://www.werkenbijutrecht.nl/vacatures",
-      "checked_at": "2026-12-20T09:48:00.955026Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Directeur Strategie & Bestuur",
-          "url": "https://www.werkenbijutrecht.nl/vacature/directeur-strategie-bestuur-1368320/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "aa6f34472e3bd1d949bb045c2969849209f6781555d1770c1a585b0879dfd399",
-      "new_count": 0
-    },
-    {
-      "name": "Metropoolregio Amsterdam (MRA)",
-      "sector": "Overheid",
-      "source_url": "https://metropoolregioamsterdam.nl/vacatures",
-      "checked_at": "2026-12-20T09:48:01.008356Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "85ca37f9a9902ea75db37d7ca16830e46b5ea25a876b004bf157f10bb48bc0d6",
-      "new_count": 0
-    },
-    {
-      "name": "Metropoolregio Rotterdam Den Haag (MRDH)",
-      "sector": "Overheid",
-      "source_url": "https://mrdh.nl/vacatures",
-      "checked_at": "2026-12-20T09:48:01.086987Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "9af218993960ac0a32529bd8082f55382128904dc87f92c16ef3052a871182ba",
-      "new_count": 0
-    },
-    {
-      "name": "Waterschap Amstel, Gooi en Vecht",
-      "sector": "Overheid",
-      "source_url": "https://www.waterschap-agv.nl/over-ons/werken-bij-ons/",
-      "checked_at": "2026-12-20T09:48:01.202895Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Hoogheemraadschap van Delfland",
-      "sector": "Overheid",
-      "source_url": "https://www.hhdelfland.nl/over-ons/werken-bij",
-      "checked_at": "2026-12-20T09:48:01.348762Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "a503578e4badae643852d2477aaa1394a9a3c16ec11b0089abb3ab1ade1912e6",
-      "new_count": 0
-    },
-    {
-      "name": "Hoogheemraadschap van Rijnland",
-      "sector": "Overheid",
-      "source_url": "https://www.rijnland.net/over-rijnland/werken-bij-rijnland/",
-      "checked_at": "2026-12-20T09:48:04.677463Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Archief website",
-          "url": "https://www.rijnland.nl/over-rijnland/archieven-en-erfgoed/archieven-en-collecties/archief-website/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "f7cc1e0181605119c4c05bd7e16579d32fba1ba06fdf9de2918be2f5cf8477a0",
-      "new_count": 0
-    },
-    {
-      "name": "Hoogheemraadschap Schieland & Krimpenerwaard",
-      "sector": "Overheid",
-      "source_url": "https://www.schielandendekrimpenerwaard.nl/werken-bij",
-      "checked_at": "2026-12-20T09:48:07.176610Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Archief",
-          "url": "https://schielandkrimpenerwaard.archiefweb.eu/#archive",
-          "is_new": false
-        }
-      ],
-      "page_hash": "37190e36a3f1f819572a244837bb3149e4af32d0d5e755a85f0e4b8f343874db",
-      "new_count": 0
-    },
-    {
-      "name": "Kansen voor West",
-      "sector": "Overheid",
-      "source_url": "https://www.kansenvoorwest2.nl/nl/",
-      "checked_at": "2026-12-20T09:48:07.182902Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "423a9f5099242b36ee1a02184392d1aa43aa3c0ff5d1c3c7a46b2b839186db83",
-      "new_count": 0
-    },
-    {
-      "name": "TNO (Energy & Transition)",
-      "sector": "Overheid",
-      "source_url": "https://www.tno.nl/nl/over-tno/werken-bij-tno/",
-      "checked_at": "2026-12-20T09:48:07.686904Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "2f30c5aa5dc77254c0572d80a8fc8972be1e6c7fecabeda46a6e9d64300c436a",
-      "new_count": 0
-    },
-    {
-      "name": "CBS",
-      "sector": "Overheid",
-      "source_url": "https://www.werkenbijhetcbs.nl/vacatures",
-      "checked_at": "2026-12-20T09:48:10.459295Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "439bea37c95b40030dc8bf12e1d181a1afcdd30509a3287493cc198a02568fc8",
-      "new_count": 0
-    },
-    {
-      "name": "Planbureau voor de Leefomgeving (PBL)",
-      "sector": "Overheid",
-      "source_url": "https://www.pbl.nl/over-het-pbl/werken-bij",
-      "checked_at": "2026-12-20T09:48:11.434351Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Archief",
-          "url": "https://www.pbl.nl/over-het-pbl/archief",
-          "is_new": false
-        }
-      ],
-      "page_hash": "3ebd76d2e227e9c1ce02dfc08a16793ab4aa7e79734abba92af39527187ecf54",
-      "new_count": 0
-    },
-    {
-      "name": "Centraal Planbureau (CPB)",
-      "sector": "Overheid",
-      "source_url": "https://www.cpb.nl/werken-bij",
-      "checked_at": "2026-12-20T09:48:11.441405Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "223d15c76f6c98f6b651be2625951f8a496c6ae1ddd3c8758a6bd34aa21e9d2b",
-      "new_count": 0
-    },
-    {
-      "name": "Ministerie van EZK",
-      "sector": "Overheid",
-      "source_url": "https://www.werkenbijdeoverheid.nl/",
-      "checked_at": "2026-12-20T09:48:13.218726Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "ce2ed1cbb999e533930721ad706b5af759795583720cbec26734f4bdf653a1e9",
-      "new_count": 0
-    },
-    {
-      "name": "Ministerie van IenW",
-      "sector": "Overheid",
-      "source_url": "https://www.werkenbijdeoverheid.nl/",
-      "checked_at": "2026-12-20T09:48:15.472966Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "3bca0b374ad4cfddb9086ac2c67fa956a5c6a3b1f58fc30d61b1f0fd72eafb18",
-      "new_count": 0
-    },
-    {
-      "name": "Schiphol Group",
-      "sector": "Infra",
-      "source_url": "https://www.werkenbijschiphol.nl/",
-      "checked_at": "2026-12-20T09:48:15.605506Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "HR, Legal & Support\nEmma doet alles voor sociale veiligheid\nEmma Keulen | Senior Manager Compliance & Ethics\nLees verder",
-          "url": "https://www.schipholcareers.nl/nieuws/testimonials/de-mens-centraal-schiphol",
-          "is_new": false
-        }
-      ],
-      "page_hash": "8988d1ea66fff67c2ecde3b4c3b5efdf9f289720e522def48c04c9d5c3caadc5",
-      "new_count": 0
-    },
-    {
-      "name": "ProRail",
-      "sector": "Infra",
-      "source_url": "https://www.werkenbijprorail.nl/vacatures",
-      "checked_at": "2026-12-20T09:48:16.619929Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "3d88a7e61f7c0fc561a1229782dbf36b44ae8598cbc57cefabbae7de62191da5",
-      "new_count": 0
-    },
-    {
-      "name": "NS Stations",
-      "sector": "Infra",
-      "source_url": "https://www.werkenbijns.nl/vacatures",
-      "checked_at": "2026-12-20T09:48:16.819691Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "e9f43df866e23a800f98bc9391dc28b7653a9978a665182d8e556df652ece806",
-      "new_count": 0
-    },
-    {
-      "name": "SADC",
-      "sector": "Infra",
-      "source_url": "https://sadc.nl/over-ons/vacatures/",
-      "checked_at": "2026-12-20T09:48:18.653862Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Directeur Financiën & Bedrijfsvoering (CFO) bij SADC\nFull Time\nBekijk vacature",
-          "url": "https://www.sadc.nl/vacatures/directeur-financien-bedrijfsvoering-cfo-bij-sadc/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "9d82f1951250f545c4c5acd530d18ec3498ef57e1defcb4d80f22b553a0afca5",
-      "new_count": 0
-    },
-    {
-      "name": "BPD",
-      "sector": "Vastgoed",
-      "source_url": "https://www.bpd.nl/over-bpd/werken-bij-bpd",
-      "checked_at": "2026-12-20T09:48:20.541852Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "3ca69ff4f636e5bd282ea7480168da5f4a2a119c3d49e9da62f854c9d3c4538d",
-      "new_count": 0
-    },
-    {
-      "name": "AM",
-      "sector": "Vastgoed",
-      "source_url": "https://www.am.nl/over-am/werken-bij-am/",
-      "checked_at": "2026-12-20T09:48:20.561823Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "b01e2ba43eead0c680971f02afd17a0f494572ead331b5b30a727675b7d5c3ab",
-      "new_count": 0
-    },
-    {
-      "name": "Blauwhoed",
-      "sector": "Vastgoed",
-      "source_url": "https://blauwhoed.nl/over-ons/werken-bij-blauwhoed",
-      "checked_at": "2026-12-20T09:48:20.733358Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "15e84e991d68e4531330202ae29530b59610e0798583954d798cfdf4a8edd664",
-      "new_count": 0
-    },
-    {
-      "name": "Heijmans",
-      "sector": "Bouw",
-      "source_url": "https://www.werkenbijheijmans.nl/vacatures",
-      "checked_at": "2026-12-20T09:48:26.297154Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "ff8ce0f585c0a29392dbd0a846f0456fa4e30d0a409387737f971af0bdd13dcf",
-      "new_count": 0
-    },
-    {
-      "name": "BAM Nederland",
-      "sector": "Bouw",
-      "source_url": "https://www.bam.com/nl/werken-bij-bam",
-      "checked_at": "2026-12-20T09:48:26.542757Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Raad van bestuur",
-          "url": "https://www.bam.com/nl/over-bam/bestuur/raad-van-bestuur",
-          "is_new": false
-        }
-      ],
-      "page_hash": "32e7bf5bccae4ca535e1d7deaf70d03f7c910a9b0b6cc91481211a95003d569e",
-      "new_count": 0
-    },
-    {
-      "name": "VolkerWessels",
-      "sector": "Bouw",
-      "source_url": "https://www.volkerwessels.com/nl/werken-bij",
-      "checked_at": "2026-12-20T09:48:27.964942Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "08e43bd206bfc1581ab77b45b6222c3360071020dbeea09949b3f4f172a9518b",
-      "new_count": 0
-    },
-    {
-      "name": "Dura Vermeer",
-      "sector": "Bouw",
-      "source_url": "https://www.duravermeer.nl/werken-bij",
-      "checked_at": "2026-12-20T09:48:28.751895Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "2132d259cd4b07b967a9d4f81a87e96996201b2342156e9e869548f62ec6bd8d",
-      "new_count": 0
-    },
-    {
-      "name": "Ballast Nedam",
-      "sector": "Bouw",
-      "source_url": "https://www.ballast-nedam.nl/werken-bij",
-      "checked_at": "2026-12-20T09:48:29.217544Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "bd4dedc5b1088bf9cfe1c7e4fa83d47548343ff9c955dfd0c86811addc305fbf",
-      "new_count": 0
-    },
-    {
-      "name": "Arcadis",
-      "sector": "Advies",
-      "source_url": "https://www.arcadis.com/nl-nl/carriere",
-      "checked_at": "2026-12-20T09:48:30.495429Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "e5398da8db1d58fabf73e484b59476ceeb1999accb41e61ebcd3e71fab34d304",
-      "new_count": 0
-    },
-    {
-      "name": "Royal HaskoningDHV",
-      "sector": "Advies",
-      "source_url": "https://www.royalhaskoningdhv.com/careers",
-      "checked_at": "2026-12-20T09:48:33.104315Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Principal Mechanical Building Services Engineer\nBirmingham\n\nEngineer Specialists\n\nBuildings",
-          "url": "https://www.haskoning.com/en/careers/vacancies/principal-mechanical-building-services-engineer-4787",
-          "is_new": false
-        }
-      ],
-      "page_hash": "73ec4a9c1848ec1be65fba568926d955528a60594dc4a1af92ba32845b353d8b",
-      "new_count": 0
-    },
-    {
-      "name": "Sweco Nederland",
-      "sector": "Advies",
-      "source_url": "https://www.sweco.nl/werken-bij/",
-      "checked_at": "2026-12-20T09:48:33.874525Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "07404d58bb6008e64d6a22fcf4e8efdf25c54d9e365745e1b59c816c19107c4a",
-      "new_count": 0
-    },
-    {
-      "name": "Witteveen+Bos",
-      "sector": "Advies",
-      "source_url": "https://www.witteveenbos.com/nl/werken-bij/",
-      "checked_at": "2026-12-20T09:48:35.323776Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "911e61e2951e1b56250890fcac9dcc96dd125ca5c51c089d492c952b7c3bfd06",
-      "new_count": 0
-    },
-    {
-      "name": "Tauw",
-      "sector": "Advies",
-      "source_url": "https://www.tauw.com/nl/werken-bij-tauw/",
-      "checked_at": "2026-12-20T09:48:36.281005Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "31d89589bfe80bcf7ac528226ba1714b3aa482e1b162d46e043db14d558b5613",
-      "new_count": 0
-    },
-    {
-      "name": "Antea Group",
-      "sector": "Advies",
-      "source_url": "https://www.anteagroup.nl/nl/werken-bij",
-      "checked_at": "2026-12-20T09:48:40.023705Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "5b66d0bc7c31b195879b7e3c3e1072a711438a4a0786ec7ab2ff777bd0379153",
-      "new_count": 0
-    },
-    {
-      "name": "CBRE Nederland",
-      "sector": "Vastgoed",
-      "source_url": "https://www.werkenbijcbre.nl/",
-      "checked_at": "2026-12-20T09:48:41.100816Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "bc730ceaa332517a07e2df01e1d03626c53f3cb771a602b780b263d0018dce82",
-      "new_count": 0
-    },
-    {
-      "name": "JLL Nederland",
-      "sector": "Vastgoed",
-      "source_url": "https://www.jll.nl/nl/carriere",
-      "checked_at": "2026-12-20T09:48:41.140243Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "0a9075e76dc5cb4ddea761409861e5c1b44e92636f6361465f4aa7dc359c3cae",
-      "new_count": 0
-    },
-    {
-      "name": "Tata Steel Nederland",
-      "sector": "Industrie",
-      "source_url": "https://www.tatasteeljobs.nl/vacatures",
-      "checked_at": "2026-12-20T09:48:42.436360Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "7ddf84d2a8b9523d66e12d6340f79a99e210f175fd4b29a7485d6f673dae8f17",
-      "new_count": 0
-    },
-    {
-      "name": "ThyssenKrupp Veerhaven",
-      "sector": "Industrie",
-      "source_url": "https://www.thyssenkrupp-veerhaven.com/nl/carriere",
-      "checked_at": "2026-12-20T09:48:44.725925Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "DHL Supply Chain",
-      "sector": "Logistiek",
-      "source_url": "https://www.werkenbij-dhl.nl/",
-      "checked_at": "2026-12-20T09:48:46.050051Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Kuehne + Nagel",
-      "sector": "Logistiek",
-      "source_url": "https://jobs.kuehne-nagel.com/",
-      "checked_at": "2026-12-20T09:48:46.142382Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "2df4f60fc50e6d3dfd5c8ea9f52a4857d0d6c22ee7e269e1b25704caef1400b3",
-      "new_count": 0
-    },
-    {
-      "name": "PostNL",
-      "sector": "Logistiek",
-      "source_url": "https://www.werkenbijpostnl.nl/vacatures",
-      "checked_at": "2026-12-20T09:48:46.239886Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Roland Berger",
-      "sector": "Advies",
-      "source_url": "https://www.rolandberger.com/en/Join/All-Jobs",
-      "checked_at": "2026-12-20T09:48:46.379970Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Chief of Staff (all genders) – People & Organization",
-          "url": "https://rolandberger.jobs/REF4663L",
-          "is_new": false
-        },
-        {
-          "title": "Chief of Staff / Project Management Officer (all genders)",
-          "url": "https://rolandberger.jobs/REF4644E",
-          "is_new": false
-        },
-        {
-          "title": "Principal- People & Organization",
-          "url": "https://rolandberger.jobs/REF4642C",
-          "is_new": false
-        },
-        {
-          "title": "Partner - RPT",
-          "url": "https://rolandberger.jobs/REF4606K",
-          "is_new": false
-        },
-        {
-          "title": "Partner – Financial Services",
-          "url": "https://rolandberger.jobs/REF4603C",
-          "is_new": false
-        },
-        {
-          "title": "Principal",
-          "url": "https://rolandberger.jobs/REF3274Y",
-          "is_new": false
-        }
-      ],
-      "page_hash": "076c976fbc947f1647862397f677ead25e6a271da1465ca90abda23a1c78a5d8",
-      "new_count": 0
-    },
-    {
-      "name": "Berenschot",
-      "sector": "Advies",
-      "source_url": "https://www.werkenbijberenschot.nl/vacatures",
-      "checked_at": "2026-12-20T09:48:48.447655Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Ecorys",
-      "sector": "Advies",
-      "source_url": "https://careers.ecorys.com/en/vacancies",
-      "checked_at": "2026-12-20T09:48:48.652297Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Principal Consultant - Green Transition",
-          "url": "https://careers.ecorys.com/en/postings/55793cde-dce1-45c0-9eeb-50b8640c3dd3",
-          "is_new": false
-        },
-        {
-          "title": "Principal Consultant - Green TransitionResilient EconomiesRotterdam, NetherlandsPermanent",
-          "url": "https://careers.ecorys.com/en/postings/55793cde-dce1-45c0-9eeb-50b8640c3dd3",
-          "is_new": false
-        },
-        {
-          "title": "Principal Consultant - Mobiliteit",
-          "url": "https://careers.ecorys.com/en/postings/4deb3569-12e8-42b5-b938-55665234892e",
-          "is_new": false
-        },
-        {
-          "title": "Principal Consultant - MobiliteitTransport and InfrastructureRotterdam, NetherlandsPermanent",
-          "url": "https://careers.ecorys.com/en/postings/4deb3569-12e8-42b5-b938-55665234892e",
-          "is_new": false
-        },
-        {
-          "title": "Principal Consultant / Director - Markets & Industry",
-          "url": "https://careers.ecorys.com/en/postings/97bfa57b-f8cb-4454-8318-09c48821b0f2",
-          "is_new": false
-        },
-        {
-          "title": "Principal Consultant / Director - Markets & IndustryResilient EconomiesRotterdam, NetherlandsPermanent",
-          "url": "https://careers.ecorys.com/en/postings/97bfa57b-f8cb-4454-8318-09c48821b0f2",
-          "is_new": false
-        }
-      ],
-      "page_hash": "94ecba1c3f423bbc895c6833fed48c5b798c33f108176c9f66a59a7304063fef",
-      "new_count": 0
-    },
-    {
-      "name": "Rebel Group",
-      "sector": "Advies",
-      "source_url": "https://www.rebelgroup.com/careers",
-      "checked_at": "2026-12-20T09:48:49.507876Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "da32fb7512122b28c6e0cbdab92c816e12d442b3bd466e6297c69854e292d4ce",
-      "new_count": 0
-    },
-    {
-      "name": "Boer & Croon",
-      "sector": "Advies",
-      "source_url": "https://www.boercroon.nl/carrieres/vacatures/",
-      "checked_at": "2026-12-20T09:48:50.445329Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "CFO Services",
-          "url": "https://www.boercroon.nl/diensten/management-solutions/cfo-services/",
-          "is_new": false
-        },
-        {
-          "title": "Interim CEO/COO community",
-          "url": "https://www.boercroon.nl/interim-ceo-coo-community/",
-          "is_new": false
-        },
-        {
-          "title": "Interim CFO community",
-          "url": "https://www.boercroon.nl/interim-cfo-community/",
-          "is_new": false
-        },
-        {
-          "title": "Werken als Value Partner",
-          "url": "https://www.boercroon.nl/carrieres/werken-bij-boer-croon/value-partner/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "46756866057e02776b8b3cdde25437fa28e16e2865e2a6dd54304ead855d9b3c",
-      "new_count": 0
-    },
-    {
-      "name": "Deloitte (Public/Energy)",
-      "sector": "Advies",
-      "source_url": "https://www.werkenbijdeloitte.nl/",
-      "checked_at": "2026-12-20T09:48:52.691695Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "c22c810d4056ed4e9f5acc4500a68504e0bcb8ef30caf3ad400f3a5284382a7f",
-      "new_count": 0
-    },
-    {
-      "name": "PwC (Energy & Utilities)",
-      "sector": "Advies",
-      "source_url": "https://www.pwc.nl/nl/carriere.html",
-      "checked_at": "2026-12-20T09:48:54.387661Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "1069e21e735fd8d1fc21eb77ea7f9b96235e69db9e3ca2967fbf57fcbd3c2027",
-      "new_count": 0
-    },
-    {
-      "name": "VNO-NCW",
-      "sector": "Overheid",
-      "source_url": "https://www.vno-ncw.nl/vacatures",
-      "checked_at": "2026-12-20T09:48:55.252905Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "4a514c17f803aca91f4ebdc309cc8e9c296358664c4b47ef50500040ba9e857b",
-      "new_count": 0
-    },
-    {
-      "name": "Objeqtive Recruitment",
-      "sector": "Recruitment",
-      "source_url": "https://www.objeqtive.nl/vacatures.html",
-      "checked_at": "2026-12-20T09:48:57.619212Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "d9b45cd9cc6beecd415f10486a6befc5f1e52be0979ffc785b45995a366cad0d",
-      "new_count": 0
-    },
-    {
-      "name": "People Select",
-      "sector": "Recruitment",
-      "source_url": "https://peopleselect.nl/vacatures/",
-      "checked_at": "2026-12-20T09:49:00.175525Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "SCM Executives",
-      "sector": "Recruitment",
-      "source_url": "https://scm-executives.nl/vacatures/",
-      "checked_at": "2026-12-20T09:49:00.879773Z",
-      "status": "error: kon pagina niet laden (TimeoutError)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Logiprof",
-      "sector": "Recruitment",
-      "source_url": "https://www.logiprof.nl/vacatures/",
-      "checked_at": "2026-12-20T09:49:01.204783Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Supply Chain Director",
-          "url": "https://www.logiprof.nl/vacature-supply-chain-coordinator/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "cbc3cd568c220bea0f31885ab0533808ed4bc709885989136a937ebb87468371",
-      "new_count": 0
-    },
-    {
-      "name": "Top of Minds",
-      "sector": "Recruitment",
-      "source_url": "https://topofminds.com/vacatures/",
-      "checked_at": "2026-12-20T09:49:03.548422Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "9d57a38bc0981b3283fafcf9370febb9ab533ff2ead0e52eddc8cf34bb146bde",
-      "new_count": 0
-    },
-    {
-      "name": "Michael Page",
-      "sector": "Recruitment",
-      "source_url": "https://www.michaelpage.nl/jobs/energy-natural-resources/netherlands",
-      "checked_at": "2026-12-20T09:49:05.830831Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Co Managing Director",
-          "url": "https://www.michaelpage.nl/job-detail/co-managing-director-benelux-duurzame-energie/ref/jn-112026-7143154",
-          "is_new": false
-        },
-        {
-          "title": "Hoofd Interne Communicatie a.i. - Technische Dienstverlening",
-          "url": "https://www.michaelpage.nl/job-detail/hoofd-interne-communicatie-ai/ref/jn-112026-7155216",
-          "is_new": false
-        }
-      ],
-      "page_hash": "8cbf09d3b5051400de6af417d6bfd72a9571ccda16fef1e28c151a89da01fd6a",
-      "new_count": 0
-    },
-    {
-      "name": "Brunel Energy",
-      "sector": "Recruitment",
-      "source_url": "https://www.brunel.net/nl-nl/vacatures/energie",
-      "checked_at": "2026-12-20T09:49:06.200412Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "700c0e57e146f3d4fa8e5c615b7514b51601c2b9cbd052143b8662cc087aa7f2",
-      "new_count": 0
-    },
-    {
-      "name": "Sterling & Holmes",
-      "sector": "Recruitment",
-      "source_url": "https://www.sterlingholmes.com/vacatures/",
-      "checked_at": "2026-12-20T09:49:11.078535Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "ed20efece07c59bb9570afebd78486a6f554a641f961bd0236396bfe4f3a02ca",
-      "new_count": 0
-    },
-    {
-      "name": "NewRoadz",
-      "sector": "Recruitment",
-      "source_url": "https://www.newroadz.nl/vacatures/",
-      "checked_at": "2026-12-20T09:49:11.189108Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "e2c31465c9f0c8cf7e2d16516e79df7bac5ae6d7fc52cf9caa86824944c5b4b3",
-      "new_count": 0
-    },
-    {
-      "name": "Helder Maritiem",
-      "sector": "Recruitment",
-      "source_url": "https://www.heldermaritiem.com/vacatures/",
-      "checked_at": "2026-12-20T09:49:15.021103Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "4f79e521b6e65fe52545ca30aa7301bbd57942a3cfbf157afe2e1f535e619c78",
-      "new_count": 0
-    },
-    {
-      "name": "Yacht Executive",
-      "sector": "Recruitment",
-      "source_url": "https://www.yacht.nl/vacatures?vakgebied=directie-en-strategie",
-      "checked_at": "2026-12-20T09:49:17.077412Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "ecc8ed15ca44f33e1e1e02534372f3bffa4654b0d0a44db862bd325766efaa45",
-      "new_count": 0
-    },
-    {
-      "name": "Korn Ferry",
-      "sector": "Executive Search",
-      "source_url": "https://jobs.candidate.kornferry.com/jobs",
-      "checked_at": "2026-12-20T09:49:17.583263Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Chief Growth Officer",
-          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-San-Mateo-California/301361636",
-          "is_new": false
-        },
-        {
-          "title": "Melvin & Bren Simon Director of the Indianapolis Museum of Art at Newfields",
-          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Indianapolis-Indiana/300988413",
-          "is_new": false
-        },
-        {
-          "title": "Vice President (People & Culture)",
-          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Lismore-New-South-Wales/300388018",
-          "is_new": false
-        },
-        {
-          "title": "System Director, Patient Experience",
-          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Houston-Texas/300966440",
-          "is_new": false
-        },
-        {
-          "title": "Newfields - Chief Financial Officer",
-          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Indianapolis-Indiana/300966438",
-          "is_new": false
-        }
-      ],
-      "page_hash": "ec2c2be28976591d3507397919add85022188b5aa1dc69de24edb001bd330cb7",
-      "new_count": 0
-    },
-    {
-      "name": "Egon Zehnder",
-      "sector": "Executive Search",
-      "source_url": "https://www.egonzehnder.com/office/amsterdam",
-      "checked_at": "2026-12-20T09:49:19.622281Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "CEO Successions",
-          "url": "https://www.egonzehnder.com/what-we-do/ceo-successions",
-          "is_new": false
-        },
-        {
-          "title": "CEO Search",
-          "url": "https://www.egonzehnder.com/what-we-do/ceo-search",
-          "is_new": false
-        },
-        {
-          "title": "Board Directors & Chairs",
-          "url": "https://www.egonzehnder.com/functions/board-directors-chairs",
-          "is_new": false
-        },
-        {
-          "title": "Chief Executive Officers",
-          "url": "https://www.egonzehnder.com/functions/chief-executive-officers",
-          "is_new": false
-        },
-        {
-          "title": "CFO & Audit Chair",
-          "url": "https://www.egonzehnder.com/functions/cfo-audit-chair",
-          "is_new": false
-        },
-        {
-          "title": "Chief AI, Data & Analytics Officers",
-          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-ai-officers",
-          "is_new": false
-        },
-        {
-          "title": "Chief Information Officers",
-          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-information-officers",
-          "is_new": false
-        },
-        {
-          "title": "Chief Information Security Officers",
-          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-information-security-officers",
-          "is_new": false
-        },
-        {
-          "title": "Chief Product Officers",
-          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-product-officers",
-          "is_new": false
-        },
-        {
-          "title": "Chief Technology Officers",
-          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-technology-officers",
-          "is_new": false
-        }
-      ],
-      "page_hash": "e6bfe8239166a406d7a37f1228f8e737f0d011dc52342fe1c65e96bbf788a221",
+      "page_hash": "4832fc697e978264846448aca982db501ac1851bb4b90da3ef96454cb18fe97b",
       "new_count": 0
     }
   ]
