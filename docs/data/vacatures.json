@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:17:05.545397Z",
+  "generated_at": "2026-12-21T11:17:22.230162Z",
   "partial_run": true,
   "organizations": [
     {
@@ -662,11 +662,173 @@
       "new_count": 0
     },
     {
+      "name": "Metropoolregio Amsterdam (MRA)",
+      "sector": "Overheid",
+      "source_url": "https://metropoolregioamsterdam.nl/vacatures",
+      "checked_at": "2026-12-21T11:17:03.270863Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "c81f556ba0c8cfad80ebd0f6ff06d1a988a877190f6d05f3e2efa68215656c8d",
+      "new_count": 0
+    },
+    {
+      "name": "Metropoolregio Rotterdam Den Haag (MRDH)",
+      "sector": "Overheid",
+      "source_url": "https://mrdh.nl/vacatures",
+      "checked_at": "2026-12-21T11:17:03.670867Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "46cc7270fe6526b05e60cdf5881ea1f59d2821660c088ad23ccdc5d0d584ce0b",
+      "new_count": 0
+    },
+    {
       "name": "Waterschap Amstel, Gooi en Vecht",
       "sector": "Overheid",
       "source_url": "https://www.waterschap-agv.nl/over-ons/werken-bij-ons/",
       "checked_at": "2026-12-21T11:17:05.123372Z",
       "status": "error: kon pagina niet laden (Error)",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "Hoogheemraadschap van Delfland",
+      "sector": "Overheid",
+      "source_url": "https://www.hhdelfland.nl/over-ons/werken-bij",
+      "checked_at": "2026-12-21T11:17:05.238116Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "5d2e28d535af4a617a133e96395869c9f4af606118013763a1b8413cb3b23e60",
+      "new_count": 0
+    },
+    {
+      "name": "Hoogheemraadschap van Rijnland",
+      "sector": "Overheid",
+      "source_url": "https://www.rijnland.net/over-rijnland/werken-bij-rijnland/",
+      "checked_at": "2026-12-21T11:17:05.544431Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Archief website",
+          "url": "https://www.rijnland.nl/over-rijnland/archieven-en-erfgoed/archieven-en-collecties/archief-website/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "41ca905f80796abe89213db8e0c38a1fcea83feb1f1f31ba08a06b516c002e99",
+      "new_count": 0
+    },
+    {
+      "name": "Hoogheemraadschap Schieland & Krimpenerwaard",
+      "sector": "Overheid",
+      "source_url": "https://www.schielandendekrimpenerwaard.nl/werken-bij",
+      "checked_at": "2026-12-21T11:17:08.155480Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Archief",
+          "url": "https://schielandkrimpenerwaard.archiefweb.eu/#archive",
+          "is_new": false
+        }
+      ],
+      "page_hash": "37190e36a3f1f819572a244837bb3149e4af32d0d5e755a85f0e4b8f343874db",
+      "new_count": 0
+    },
+    {
+      "name": "Kansen voor West",
+      "sector": "Overheid",
+      "source_url": "https://www.kansenvoorwest2.nl/nl/",
+      "checked_at": "2026-12-21T11:17:08.942490Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "338f62e06f3d61a90a491d16c14423bc0bae3960e3bf5149028290fe72dbe256",
+      "new_count": 0
+    },
+    {
+      "name": "TNO (Energy & Transition)",
+      "sector": "Overheid",
+      "source_url": "https://www.tno.nl/nl/over-tno/werken-bij-tno/",
+      "checked_at": "2026-12-21T11:17:10.770437Z",
+      "status": "error: Page.content: Target page, context or browser has been closed",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "CBS",
+      "sector": "Overheid",
+      "source_url": "https://www.werkenbijhetcbs.nl/vacatures",
+      "checked_at": "2026-12-21T11:17:11.611771Z",
+      "status": "error: Page.content: Target page, context or browser has been closed",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "Planbureau voor de Leefomgeving (PBL)",
+      "sector": "Overheid",
+      "source_url": "https://www.pbl.nl/over-het-pbl/werken-bij",
+      "checked_at": "2026-12-21T11:17:11.834568Z",
+      "status": "error: Page.content: Target page, context or browser has been closed",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "Centraal Planbureau (CPB)",
+      "sector": "Overheid",
+      "source_url": "https://www.cpb.nl/werken-bij",
+      "checked_at": "2026-12-21T11:17:11.955361Z",
+      "status": "error: Page.content: Target page, context or browser has been closed",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "Ministerie van EZK",
+      "sector": "Overheid",
+      "source_url": "https://www.werkenbijdeoverheid.nl/",
+      "checked_at": "2026-12-21T11:17:22.221771Z",
+      "status": "error: Browser.new_context: Target page, context or browser has been closed",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "Ministerie van IenW",
+      "sector": "Overheid",
+      "source_url": "https://www.werkenbijdeoverheid.nl/",
+      "checked_at": "2026-12-21T11:17:22.222895Z",
+      "status": "error: Browser.new_context: Target page, context or browser has been closed",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "Schiphol Group",
+      "sector": "Infra",
+      "source_url": "https://www.werkenbijschiphol.nl/",
+      "checked_at": "2026-12-21T11:17:22.223748Z",
+      "status": "error: Browser.new_context: Target page, context or browser has been closed",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "ProRail",
+      "sector": "Infra",
+      "source_url": "https://www.werkenbijprorail.nl/vacatures",
+      "checked_at": "2026-12-21T11:17:22.224749Z",
+      "status": "error: Browser.new_context: Target page, context or browser has been closed",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "NS Stations",
+      "sector": "Infra",
+      "source_url": "https://www.werkenbijns.nl/vacatures",
+      "checked_at": "2026-12-21T11:17:22.225708Z",
+      "status": "error: Browser.new_context: Target page, context or browser has been closed",
       "vacancies": [],
       "page_hash": null,
       "new_count": 0
