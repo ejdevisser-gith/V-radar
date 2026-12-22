@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-21T11:17:26.003186Z",
-  "partial_run": false,
+  "generated_at": "2026-12-22T10:52:54.981925Z",
+  "partial_run": true,
   "organizations": [
     {
       "name": "Havenbedrijf Rotterdam",
       "sector": "Havens",
       "source_url": "https://werkenbij.portofrotterdam.com/",
-      "checked_at": "2026-12-21T11:15:57.793349Z",
+      "checked_at": "2026-12-22T10:52:35.396352Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "99b6949bdc94f6ff0c3afb93ab97898d87cf9df209b8a4b5244e2728e896ecdd",
+      "page_hash": "cac63bd23f0cada709883ff625ef3ddf807328151ccf1dd5d7778e9147318800",
       "new_count": 0
     },
     {
       "name": "Havenbedrijf Amsterdam",
       "sector": "Havens",
       "source_url": "https://www.portofamsterdam.com/nl/over-de-haven/werken-bij",
-      "checked_at": "2026-12-21T11:15:57.794366Z",
+      "checked_at": "2026-12-22T10:52:35.397746Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "6368fb24fb8f821984ea730625d675e4ec3f3853b9df068defa4953a18e63281",
+      "page_hash": "7c72d025bf8f928a0969843e3e68498a6209facb94f176d065f9681691a8bfbe",
       "new_count": 0
     },
     {
       "name": "North Sea Port",
       "sector": "Havens",
       "source_url": "https://www.northseaport.com/vacatures",
-      "checked_at": "2026-12-21T11:15:57.798708Z",
-      "status": "error: kon pagina niet laden (TimeoutError)",
+      "checked_at": "2026-12-22T10:52:35.400887Z",
+      "status": "ok",
       "vacancies": [],
-      "page_hash": null,
+      "page_hash": "d6452b9a3030218a755b86bf4500dfd95ab0f803802dec0fb7b3ebb59f1d663f",
       "new_count": 0
     },
     {
       "name": "Havenbedrijf Moerdijk",
       "sector": "Havens",
       "source_url": "https://www.portofmoerdijk.nl/nieuws/vacatures",
-      "checked_at": "2026-12-21T11:15:57.799623Z",
+      "checked_at": "2026-12-22T10:52:35.401910Z",
       "status": "ok",
       "vacancies": [],
       "page_hash": "71090ef1b82cbb5a2390cbafa8d7ea0a67467be1da33c1efb96781a970b74d9a",
@@ -46,97 +46,97 @@
       "name": "Vopak",
       "sector": "Havens",
       "source_url": "https://www.vopak.com/careers",
-      "checked_at": "2026-12-21T11:16:00.393463Z",
+      "checked_at": "2026-12-22T10:52:38.379715Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "86fcc80dd35eb41cbd86cf873b716085b10d28de53a52ecccb350823f8f971a5",
+      "page_hash": "c6ac0bd4ca3c954b23488cc5f03a1f9a40fc026e96010ec37db7c9c39f999d69",
       "new_count": 0
     },
     {
       "name": "HES International",
       "sector": "Havens",
       "source_url": "https://werkenbijhes.eu/nl/home",
-      "checked_at": "2026-12-21T11:16:01.446786Z",
+      "checked_at": "2026-12-22T10:52:39.908614Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "bcd1395e709ff80c9434b67b391b48531312c085ec3058ca74bc4c85edc49746",
+      "page_hash": "d5f8ef4259d9c3ca89136f7250cd794ff0b7298733c8dd2d58fdd8a35703e493",
       "new_count": 0
     },
     {
       "name": "ECT (Hutchison Ports)",
       "sector": "Havens",
       "source_url": "https://www.ect.nl/nl/vacatures",
-      "checked_at": "2026-12-21T11:16:01.586350Z",
+      "checked_at": "2026-12-22T10:52:39.918010Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "ce37d923400f576e9ca1bca235a07128488cebaf7a28d2e3555056dfd3de835d",
+      "page_hash": "d94c93ac8512b59be6c1396cc1015ed3ead13c80df6b1c1ec232ef52dc5f3de8",
       "new_count": 0
     },
     {
       "name": "Advario",
       "sector": "Havens",
       "source_url": "https://advario.com/careers",
-      "checked_at": "2026-12-21T11:16:03.235888Z",
+      "checked_at": "2026-12-22T10:52:39.994006Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "8b050743822df15c8fc3be2c8067c11afee15fc010595d38077a6874c179559f",
+      "page_hash": "f2dc370f0e06372b2bcca6ed9d79dc9d3142cd47021bb097aa360e3ff0f8a418",
       "new_count": 0
     },
     {
       "name": "Port of Den Helder",
       "sector": "Havens",
       "source_url": "https://www.portofdenhelder.eu/nl/vacatures",
-      "checked_at": "2026-12-21T11:16:05.870235Z",
+      "checked_at": "2026-12-22T10:52:41.190574Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "208d15c12b429f9b31963cc5e7846e32718675aba9f3c78a802230672e487bbd",
+      "page_hash": "4a2a7a14af7b3565e97766e3637a396c26ee3ce547de7cd885fdd48c5f71090d",
       "new_count": 0
     },
     {
       "name": "Boskalis",
       "sector": "Maritiem",
       "source_url": "https://careers.boskalis.com/",
-      "checked_at": "2026-12-21T11:16:07.631593Z",
+      "checked_at": "2026-12-22T10:52:44.541236Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "4f75de307ddaa2feb8819caa08ca25fdedc28880c2598f1bf0011b156cdd96d4",
+      "page_hash": "0c05325cc49ca17ca894b4c66219843ccabc02bb2a7c47151877d07419606fef",
       "new_count": 0
     },
     {
       "name": "Van Oord",
       "sector": "Maritiem",
       "source_url": "https://www.vanoord.com/careers",
-      "checked_at": "2026-12-21T11:16:10.323453Z",
+      "checked_at": "2026-12-22T10:52:44.774337Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "e10dea566191255e555b3478517962c6868a0d6efd60e82ad76f770cca3ce241",
+      "page_hash": "8e4865ee5a4d18871db8c3c3ce51846e9e447dcaa7ba0fe3407af642628dd33e",
       "new_count": 0
     },
     {
       "name": "Damen Shipyards",
       "sector": "Maritiem",
       "source_url": "https://career.damen.com/",
-      "checked_at": "2026-12-21T11:16:12.300355Z",
+      "checked_at": "2026-12-22T10:52:47.217724Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "05614fdceec193dac8bb1b47a7425960cd101bcc57304e24bf5973013e9bbeed",
+      "page_hash": "7f252f303357432a77d6079a2f440e4aae851b94e6f44ab3f10847ed92b1f5ac",
       "new_count": 0
     },
     {
       "name": "Kotug International",
       "sector": "Maritiem",
       "source_url": "https://www.kotug.com/careers/",
-      "checked_at": "2026-12-21T11:16:12.495418Z",
+      "checked_at": "2026-12-22T10:52:48.731713Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "373729f976bf22e4db1fb628a990ad5ebebf2da1e215a786796e3d22442d32d0",
+      "page_hash": "97709a3c27c61ad175f1081068d98e36e7654e6003c31e5726c21b3c68414417",
       "new_count": 0
     },
     {
       "name": "Spliethoff Group",
       "sector": "Maritiem",
       "source_url": "https://www.spliethoff.com/careers",
-      "checked_at": "2026-12-21T11:16:15.524319Z",
+      "checked_at": "2026-12-22T10:52:49.899217Z",
       "status": "ok",
       "vacancies": [],
       "page_hash": "fb019d81e0c02729f4c13beb3c0b4846f6d90cbda300a8c9061cfcf743d6e88d",
@@ -146,1121 +146,10 @@
       "name": "Wagenborg",
       "sector": "Maritiem",
       "source_url": "https://www.wagenborg.com/careers",
-      "checked_at": "2026-12-21T11:16:16.451287Z",
+      "checked_at": "2026-12-22T10:52:50.327922Z",
       "status": "ok",
       "vacancies": [],
-      "page_hash": "4832fc697e978264846448aca982db501ac1851bb4b90da3ef96454cb18fe97b",
-      "new_count": 0
-    },
-    {
-      "name": "DFDS Seaways",
-      "sector": "Maritiem",
-      "source_url": "https://www.dfds.com/en/about/jobs",
-      "checked_at": "2026-12-21T11:16:16.994737Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "5b9ba3727a858d43326b853a053edca51a4d88c260a0f64b5e26c053ce415c67",
-      "new_count": 0
-    },
-    {
-      "name": "Samskip",
-      "sector": "Maritiem",
-      "source_url": "https://www.samskip.com/careers/",
-      "checked_at": "2026-12-21T11:16:17.931772Z",
-      "status": "warning: pagina leeg of geblokkeerd (mogelijk bot-detectie)",
-      "vacancies": [],
-      "page_hash": "b5368cc5ef063c60489b951e65d8adc5b0690d930d3ed7eb1b080cf0087ba15f",
-      "new_count": 0
-    },
-    {
-      "name": "C. Steinweg Group",
-      "sector": "Maritiem",
-      "source_url": "https://www.steinweg.com/careers/",
-      "checked_at": "2026-12-21T11:16:18.617673Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "be10fbd1b9a7c2ec625f269b97c9a5162679877f2f455ad08d5ced0aca28eb6e",
-      "new_count": 0
-    },
-    {
-      "name": "Verbrugge Terminals",
-      "sector": "Maritiem",
-      "source_url": "https://www.verbruggeinternational.com/nl/werken-bij",
-      "checked_at": "2026-12-21T11:16:20.564640Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "e5a2f489093d641908485c11024a0623938a3bb7d13f5eda41b98aaa0e8e04e6",
-      "new_count": 0
-    },
-    {
-      "name": "Zeehaven IJmuiden",
-      "sector": "Maritiem",
-      "source_url": "https://www.zeehaven.nl/nl/over-ons/vacatures/",
-      "checked_at": "2026-12-21T11:16:22.159057Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Algemeen Directeur Zeehaven zwaait af",
-          "url": "https://zeehaven.nl/algemeen-directeur-zeehaven-zwaait-af/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "dcab728730c51d891a7f9f2c93ffaa978a37ac2aca8e5fdf70e223d27ecba772",
-      "new_count": 0
-    },
-    {
-      "name": "Gasunie",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijgasunie.nl/vacatures",
-      "checked_at": "2026-12-21T11:16:22.226482Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "4ddf5c7ba37af523a6891f445615c75be24e8110bf4f3434659e48ef351d48fe",
-      "new_count": 0
-    },
-    {
-      "name": "TenneT",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijtennet.nl/vacatures",
-      "checked_at": "2026-12-21T11:16:24.050402Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "6406717876add2e51e4956bcd5de754aa141c94f35e58d5a3d25f1e1dbb93874",
-      "new_count": 0
-    },
-    {
-      "name": "Alliander",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijalliander.com/vacatures",
-      "checked_at": "2026-12-21T11:16:26.727853Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "b3faf72cf3732140d2cb69847ea489d838c886f97d60d72fc1a3513c94aa1aae",
-      "new_count": 0
-    },
-    {
-      "name": "Stedin",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijstedin.net/vacatures",
-      "checked_at": "2026-12-21T11:16:29.003088Z",
-      "status": "warning: pagina leeg of geblokkeerd (mogelijk bot-detectie)",
-      "vacancies": [],
-      "page_hash": "389fc4c844d2da787de0510df7eae76e684d813ba10a820196b53da76bf9ef41",
-      "new_count": 0
-    },
-    {
-      "name": "Eneco",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijeneco.nl/vacatures",
-      "checked_at": "2026-12-21T11:16:29.032763Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "CTO Office & Partner Management",
-          "url": "https://www.werkenbijeneco.nl/tech/cto-office-and-partner-management",
-          "is_new": false
-        }
-      ],
-      "page_hash": "6bd014132f2d50f2edb0f2d06c75728be04bf960795e91f472c17599f9f38d6d",
-      "new_count": 0
-    },
-    {
-      "name": "Vattenfall Nederland",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijvattenfall.nl/vacatures",
-      "checked_at": "2026-12-21T11:16:30.288885Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "RWE Nederland",
-      "sector": "Energie",
-      "source_url": "https://www.rwe.com/en/careers-and-jobs/",
-      "checked_at": "2026-12-21T11:16:30.397174Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Contact and service\n\nFind the right contact partner\n\nAll contact partners",
-          "url": "https://www.rwe.com/en/contact-services/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "1806d0389522fa85b2553dbcaea3a999f282edb8a865615ac4498319e655202c",
-      "new_count": 0
-    },
-    {
-      "name": "Uniper Benelux",
-      "sector": "Energie",
-      "source_url": "https://www.uniper.energy/nederland/carriere",
-      "checked_at": "2026-12-21T11:16:31.466529Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "d82500be8480e57f10522072d250fe0473ef9145d8a433fde9fc71e9c1a814bf",
-      "new_count": 0
-    },
-    {
-      "name": "Shell Nederland",
-      "sector": "Energie",
-      "source_url": "https://www.shell.nl/careers.html",
-      "checked_at": "2026-12-21T11:16:32.152100Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Direct naar de hoofd inhoud",
-          "url": "https://www.shell.nl/over-ons/carrieres.html#main",
-          "is_new": false
-        }
-      ],
-      "page_hash": "7bf1555ee633adcf63194077950c5ff84194db645e96c580cd4ab3d2b6577e02",
-      "new_count": 0
-    },
-    {
-      "name": "BP Nederland",
-      "sector": "Energie",
-      "source_url": "https://www.bp.com/nl_nl/netherlands/home/werken-bij-bp.html",
-      "checked_at": "2026-12-21T11:16:32.480516Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "146b6cb0615f4d65e68c4f4426fd8d4293fac8ea331f9f3f3b080c2e88c58b0d",
-      "new_count": 0
-    },
-    {
-      "name": "ExxonMobil Rotterdam",
-      "sector": "Energie",
-      "source_url": "https://jobs.exxonmobil.com/",
-      "checked_at": "2026-12-21T11:16:34.590241Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "10bb004a6550a4539c246100952990ffe7ea5321550f89439baa32c72892ed8c",
-      "new_count": 0
-    },
-    {
-      "name": "Energie Beheer Nederland (EBN)",
-      "sector": "Energie",
-      "source_url": "https://www.ebn.nl/werken-bij-ebn/",
-      "checked_at": "2026-12-21T11:16:34.746796Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "291ab02da3d071feb9c3274eb16f199b16ae9c3e81f8f2891bf629015b9a1c41",
-      "new_count": 0
-    },
-    {
-      "name": "Invest-NL",
-      "sector": "Energie",
-      "source_url": "https://www.invest-nl.nl/werken-bij",
-      "checked_at": "2026-12-21T11:16:35.001447Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "a3bbda250209409f1f34f2edbeb2c38f6d80b5e1c459ba0825200cb0ca0849cf",
-      "new_count": 0
-    },
-    {
-      "name": "Orsted Nederland",
-      "sector": "Energie",
-      "source_url": "https://orsted.nl/over-ons/carriere",
-      "checked_at": "2026-12-21T11:16:35.548279Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "https://policies.google.com/technologies/partner-sites?hl=en",
-          "url": "https://policies.google.com/technologies/partner-sites?hl=en",
-          "is_new": false
-        }
-      ],
-      "page_hash": "74f7c12b1eaa385f71e9432d42e4920bcb15b1f6c775b93cb12cdf1222ae0c34",
-      "new_count": 0
-    },
-    {
-      "name": "TotalEnergies",
-      "sector": "Energie",
-      "source_url": "https://services.totalenergies.nl/over-ons/werken-bij",
-      "checked_at": "2026-12-21T11:16:38.117617Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "4442e80794626abdd10336b19f84c11bafed55aa7fe91ca208b64b353bfd56d9",
-      "new_count": 0
-    },
-    {
-      "name": "Neptune Energy",
-      "sector": "Energie",
-      "source_url": "https://www.neptuneenergy.com/careers",
-      "checked_at": "2026-12-21T11:16:38.676167Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "GasTerra",
-      "sector": "Energie",
-      "source_url": "https://www.gasterra.nl/over-ons/werken-bij-gasterra",
-      "checked_at": "2026-12-21T11:16:39.180634Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "5f8c9da27068656d6bff9585d1d9dab3c1f69b427e68c138e458a2ca3f8da973",
-      "new_count": 0
-    },
-    {
-      "name": "HVC",
-      "sector": "Energie",
-      "source_url": "https://www.werkenbijhvc.nl/",
-      "checked_at": "2026-12-21T11:16:40.387001Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "2e8372261717b50cc4b8d960f6e30355d8b7526c5c6188ba714b44b795b5de3f",
-      "new_count": 0
-    },
-    {
-      "name": "Nobian",
-      "sector": "Energie",
-      "source_url": "https://www.nobian.com/careers",
-      "checked_at": "2026-12-21T11:16:40.573277Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "314412caf0fa69e2c87e195acbd910a87173ff896f569165f358632247e530dc",
-      "new_count": 0
-    },
-    {
-      "name": "Nouryon",
-      "sector": "Energie",
-      "source_url": "https://www.nouryon.com/careers/",
-      "checked_at": "2026-12-21T11:16:43.275222Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Board of directors",
-          "url": "https://www.nouryon.com/about/board-of-directors/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "dc800325601bcdefff69d63346c1c3d3e21ac69c90a203841905e112dc0dc0b6",
-      "new_count": 0
-    },
-    {
-      "name": "Air Liquide",
-      "sector": "Energie",
-      "source_url": "https://www.airliquide.com/careers",
-      "checked_at": "2026-12-21T11:16:43.704948Z",
-      "status": "warning: pagina leeg of geblokkeerd (mogelijk bot-detectie)",
-      "vacancies": [],
-      "page_hash": "5622e7783a514fd4d9c90ef123e3a962ba7ed9f22526fdd39fab64e5d95bc5f4",
-      "new_count": 0
-    },
-    {
-      "name": "Air Products",
-      "sector": "Energie",
-      "source_url": "https://www.airproducts.com/careers",
-      "checked_at": "2026-12-21T11:16:44.074625Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "64417c96ffe1979ab96720aa5cf5f5a07dabb5850b152fc6f913c077e1ea82fb",
-      "new_count": 0
-    },
-    {
-      "name": "LyondellBasell",
-      "sector": "Energie",
-      "source_url": "https://www.lyondellbasell.com/en/careers/",
-      "checked_at": "2026-12-21T11:16:44.963679Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "82376a97e8f38b09f595dfdb6afccf5753d785b0281dba14ed35db2e47f041e0",
-      "new_count": 0
-    },
-    {
-      "name": "OCI Global",
-      "sector": "Energie",
-      "source_url": "https://www.oci-global.com/careers/",
-      "checked_at": "2026-12-21T11:16:45.882222Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "13f95e67ccb43ddc0e8ad489b33f72c238b5096f8be169ac02ef4854a3bcefc8",
-      "new_count": 0
-    },
-    {
-      "name": "Neste",
-      "sector": "Energie",
-      "source_url": "https://www.neste.com/about-neste/careers",
-      "checked_at": "2026-12-21T11:16:46.083136Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "5828f83b0c2651ecca4439a1e72efa6213aad18da113850e768a4797ef45b5e9",
-      "new_count": 0
-    },
-    {
-      "name": "Gunvor",
-      "sector": "Energie",
-      "source_url": "https://gunvorgroup.com/careers/",
-      "checked_at": "2026-12-21T11:16:46.872400Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "c7ca9923fb9b335750d19a3455b40558651c30e8f90238f60083334d0127ebb3",
-      "new_count": 0
-    },
-    {
-      "name": "Vitol",
-      "sector": "Energie",
-      "source_url": "https://www.vitol.com/careers/",
-      "checked_at": "2026-12-21T11:16:48.478599Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "75709dc617cf2565ae86cf5a0392bf8989997299f6574a5b1798825f46ac3bfe",
-      "new_count": 0
-    },
-    {
-      "name": "Trafigura",
-      "sector": "Energie",
-      "source_url": "https://www.trafigura.com/careers/",
-      "checked_at": "2026-12-21T11:16:49.463747Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Trafigura appoints Helio Cumbi as Executive Director, Mozambique",
-          "url": "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-appoints-helio-cumbi-as-executive-director-mozambique/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "d090801068828bdf750ebf6aaaf1f7bb60cb15589e6b69685570133e8c032f0e",
-      "new_count": 0
-    },
-    {
-      "name": "Provincie Noord-Holland",
-      "sector": "Overheid",
-      "source_url": "https://www.noord-holland.nl/Werken_bij",
-      "checked_at": "2026-12-21T11:16:50.545532Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "ff08b601934eb6efcfe84cf1b2c277edbffd39842d167c3da48b09c569077bd8",
-      "new_count": 0
-    },
-    {
-      "name": "Provincie Zuid-Holland",
-      "sector": "Overheid",
-      "source_url": "https://www.zuid-holland.nl/over-ons/werken-bij",
-      "checked_at": "2026-12-21T11:16:52.002337Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Provinciaal archief",
-          "url": "https://www.zuid-holland.nl/actueel/provinciaal-archief/",
-          "is_new": false
-        },
-        {
-          "title": "Archief website\n(opent in nieuw venster)",
-          "url": "https://zuidholland.archiefweb.eu/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "54c0bdec6d5b96d1aa3af2ef004266fa4378eecfc70756cbba31f60409271ca8",
-      "new_count": 0
-    },
-    {
-      "name": "Rijkswaterstaat",
-      "sector": "Overheid",
-      "source_url": "https://werkenbij.rijkswaterstaat.nl/vacatures",
-      "checked_at": "2026-12-21T11:16:53.806233Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "ada7759f37292d62a800a747e457999db7c7c64d185b82864f705531e73bf743",
-      "new_count": 0
-    },
-    {
-      "name": "Rijksvastgoedbedrijf",
-      "sector": "Overheid",
-      "source_url": "https://www.biedt-ruimte.nl/vacatures",
-      "checked_at": "2026-12-21T11:16:54.672420Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "InnovationQuarter (ROM)",
-      "sector": "Overheid",
-      "source_url": "https://www.innovationquarter.nl/werken-bij/",
-      "checked_at": "2026-12-21T11:16:54.947896Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "1703d5ae150ec360df04502dad8add9dd100fe764c58f38d54bff1d67f6068d4",
-      "new_count": 0
-    },
-    {
-      "name": "ROM InWest",
-      "sector": "Overheid",
-      "source_url": "https://rominwest.nl/over-ons/vacatures/",
-      "checked_at": "2026-12-21T11:16:55.636919Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "62f9a02ff42f9f6680ae163ad4a10ca9416a63281ea661c72e87271365f365f9",
-      "new_count": 0
-    },
-    {
-      "name": "ROM Utrecht Region",
-      "sector": "Overheid",
-      "source_url": "https://www.romutrechtregion.nl/over-ons/vacatures/",
-      "checked_at": "2026-12-21T11:16:56.460682Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "a1b715daaee58e629120ae4f2ffc137fb59ed6b48931d303e89167a3c39d47fd",
-      "new_count": 0
-    },
-    {
-      "name": "Gemeente Rotterdam (Stadsontwikkeling)",
-      "sector": "Overheid",
-      "source_url": "https://www.werkenvoorrotterdam.nl/vacatures",
-      "checked_at": "2026-12-21T11:16:57.919538Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "fdd12b66d5c994bae31f879b1460c4614e9be0ed769cfed58549a25ff5f86fcc",
-      "new_count": 0
-    },
-    {
-      "name": "Gemeente Amsterdam (Grond & Ontwikkeling)",
-      "sector": "Overheid",
-      "source_url": "https://werkenbij.amsterdam.nl/vacatures",
-      "checked_at": "2026-12-21T11:16:58.776637Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Label voor [Vacature - meer informatie] niet gevonden. Financieel Business Partner",
-          "url": "https://werkenbij.amsterdam.nl/vacatures/financieel-business-partner-bd9ba0ff-2bd8-45fb-87ec-b1977c72dcc9",
-          "is_new": false
-        },
-        {
-          "title": "Financieel Business Partner",
-          "url": "https://werkenbij.amsterdam.nl/vacatures/financieel-business-partner-bd9ba0ff-2bd8-45fb-87ec-b1977c72dcc9",
-          "is_new": false
-        },
-        {
-          "title": "Meer informatie\nover de vacature Financieel Business Partner",
-          "url": "https://werkenbij.amsterdam.nl/vacatures/financieel-business-partner-bd9ba0ff-2bd8-45fb-87ec-b1977c72dcc9",
-          "is_new": false
-        }
-      ],
-      "page_hash": "9416283968c97a47137ea38ca6d7c0a84108f14fc8112e76b6026292d5a4c17d",
-      "new_count": 0
-    },
-    {
-      "name": "Gemeente Den Haag",
-      "sector": "Overheid",
-      "source_url": "https://www.werkenbijdenhaag.nl/vacatures",
-      "checked_at": "2026-12-21T11:16:59.659625Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Gemeente Utrecht",
-      "sector": "Overheid",
-      "source_url": "https://www.werkenbijutrecht.nl/vacatures",
-      "checked_at": "2026-12-21T11:17:00.008598Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "5fb258bbc785fa0e592704f2162c348d6d00e57cf09904af4a1d6b60525c3712",
-      "new_count": 0
-    },
-    {
-      "name": "Metropoolregio Amsterdam (MRA)",
-      "sector": "Overheid",
-      "source_url": "https://metropoolregioamsterdam.nl/vacatures",
-      "checked_at": "2026-12-21T11:17:03.270863Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "c81f556ba0c8cfad80ebd0f6ff06d1a988a877190f6d05f3e2efa68215656c8d",
-      "new_count": 0
-    },
-    {
-      "name": "Metropoolregio Rotterdam Den Haag (MRDH)",
-      "sector": "Overheid",
-      "source_url": "https://mrdh.nl/vacatures",
-      "checked_at": "2026-12-21T11:17:03.670867Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "46cc7270fe6526b05e60cdf5881ea1f59d2821660c088ad23ccdc5d0d584ce0b",
-      "new_count": 0
-    },
-    {
-      "name": "Waterschap Amstel, Gooi en Vecht",
-      "sector": "Overheid",
-      "source_url": "https://www.waterschap-agv.nl/over-ons/werken-bij-ons/",
-      "checked_at": "2026-12-21T11:17:05.123372Z",
-      "status": "error: kon pagina niet laden (Error)",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Hoogheemraadschap van Delfland",
-      "sector": "Overheid",
-      "source_url": "https://www.hhdelfland.nl/over-ons/werken-bij",
-      "checked_at": "2026-12-21T11:17:05.238116Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "5d2e28d535af4a617a133e96395869c9f4af606118013763a1b8413cb3b23e60",
-      "new_count": 0
-    },
-    {
-      "name": "Hoogheemraadschap van Rijnland",
-      "sector": "Overheid",
-      "source_url": "https://www.rijnland.net/over-rijnland/werken-bij-rijnland/",
-      "checked_at": "2026-12-21T11:17:05.544431Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Archief website",
-          "url": "https://www.rijnland.nl/over-rijnland/archieven-en-erfgoed/archieven-en-collecties/archief-website/",
-          "is_new": false
-        }
-      ],
-      "page_hash": "41ca905f80796abe89213db8e0c38a1fcea83feb1f1f31ba08a06b516c002e99",
-      "new_count": 0
-    },
-    {
-      "name": "Hoogheemraadschap Schieland & Krimpenerwaard",
-      "sector": "Overheid",
-      "source_url": "https://www.schielandendekrimpenerwaard.nl/werken-bij",
-      "checked_at": "2026-12-21T11:17:08.155480Z",
-      "status": "ok",
-      "vacancies": [
-        {
-          "title": "Archief",
-          "url": "https://schielandkrimpenerwaard.archiefweb.eu/#archive",
-          "is_new": false
-        }
-      ],
-      "page_hash": "37190e36a3f1f819572a244837bb3149e4af32d0d5e755a85f0e4b8f343874db",
-      "new_count": 0
-    },
-    {
-      "name": "Kansen voor West",
-      "sector": "Overheid",
-      "source_url": "https://www.kansenvoorwest2.nl/nl/",
-      "checked_at": "2026-12-21T11:17:08.942490Z",
-      "status": "ok",
-      "vacancies": [],
-      "page_hash": "338f62e06f3d61a90a491d16c14423bc0bae3960e3bf5149028290fe72dbe256",
-      "new_count": 0
-    },
-    {
-      "name": "TNO (Energy & Transition)",
-      "sector": "Overheid",
-      "source_url": "https://www.tno.nl/nl/over-tno/werken-bij-tno/",
-      "checked_at": "2026-12-21T11:17:10.770437Z",
-      "status": "error: Page.content: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "CBS",
-      "sector": "Overheid",
-      "source_url": "https://www.werkenbijhetcbs.nl/vacatures",
-      "checked_at": "2026-12-21T11:17:11.611771Z",
-      "status": "error: Page.content: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Planbureau voor de Leefomgeving (PBL)",
-      "sector": "Overheid",
-      "source_url": "https://www.pbl.nl/over-het-pbl/werken-bij",
-      "checked_at": "2026-12-21T11:17:11.834568Z",
-      "status": "error: Page.content: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Centraal Planbureau (CPB)",
-      "sector": "Overheid",
-      "source_url": "https://www.cpb.nl/werken-bij",
-      "checked_at": "2026-12-21T11:17:11.955361Z",
-      "status": "error: Page.content: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Ministerie van EZK",
-      "sector": "Overheid",
-      "source_url": "https://www.werkenbijdeoverheid.nl/",
-      "checked_at": "2026-12-21T11:17:22.221771Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Ministerie van IenW",
-      "sector": "Overheid",
-      "source_url": "https://www.werkenbijdeoverheid.nl/",
-      "checked_at": "2026-12-21T11:17:22.222895Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Schiphol Group",
-      "sector": "Infra",
-      "source_url": "https://www.werkenbijschiphol.nl/",
-      "checked_at": "2026-12-21T11:17:22.223748Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "ProRail",
-      "sector": "Infra",
-      "source_url": "https://www.werkenbijprorail.nl/vacatures",
-      "checked_at": "2026-12-21T11:17:22.224749Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "NS Stations",
-      "sector": "Infra",
-      "source_url": "https://www.werkenbijns.nl/vacatures",
-      "checked_at": "2026-12-21T11:17:22.225708Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "SADC",
-      "sector": "Infra",
-      "source_url": "https://sadc.nl/over-ons/vacatures/",
-      "checked_at": "2026-12-21T11:17:22.226752Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "BPD",
-      "sector": "Vastgoed",
-      "source_url": "https://www.bpd.nl/over-bpd/werken-bij-bpd",
-      "checked_at": "2026-12-21T11:17:22.227527Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "AM",
-      "sector": "Vastgoed",
-      "source_url": "https://www.am.nl/over-am/werken-bij-am/",
-      "checked_at": "2026-12-21T11:17:22.228593Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Blauwhoed",
-      "sector": "Vastgoed",
-      "source_url": "https://blauwhoed.nl/over-ons/werken-bij-blauwhoed",
-      "checked_at": "2026-12-21T11:17:22.229438Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Heijmans",
-      "sector": "Bouw",
-      "source_url": "https://www.werkenbijheijmans.nl/vacatures",
-      "checked_at": "2026-12-21T11:17:23.591495Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "BAM Nederland",
-      "sector": "Bouw",
-      "source_url": "https://www.bam.com/nl/werken-bij-bam",
-      "checked_at": "2026-12-21T11:17:23.592450Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "VolkerWessels",
-      "sector": "Bouw",
-      "source_url": "https://www.volkerwessels.com/nl/werken-bij",
-      "checked_at": "2026-12-21T11:17:23.593381Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Dura Vermeer",
-      "sector": "Bouw",
-      "source_url": "https://www.duravermeer.nl/werken-bij",
-      "checked_at": "2026-12-21T11:17:23.594164Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Ballast Nedam",
-      "sector": "Bouw",
-      "source_url": "https://www.ballast-nedam.nl/werken-bij",
-      "checked_at": "2026-12-21T11:17:23.594941Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Arcadis",
-      "sector": "Advies",
-      "source_url": "https://www.arcadis.com/nl-nl/carriere",
-      "checked_at": "2026-12-21T11:17:23.595602Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Royal HaskoningDHV",
-      "sector": "Advies",
-      "source_url": "https://www.royalhaskoningdhv.com/careers",
-      "checked_at": "2026-12-21T11:17:23.596454Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Sweco Nederland",
-      "sector": "Advies",
-      "source_url": "https://www.sweco.nl/werken-bij/",
-      "checked_at": "2026-12-21T11:17:23.597206Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Witteveen+Bos",
-      "sector": "Advies",
-      "source_url": "https://www.witteveenbos.com/nl/werken-bij/",
-      "checked_at": "2026-12-21T11:17:23.597787Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Tauw",
-      "sector": "Advies",
-      "source_url": "https://www.tauw.com/nl/werken-bij-tauw/",
-      "checked_at": "2026-12-21T11:17:23.598419Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Antea Group",
-      "sector": "Advies",
-      "source_url": "https://www.anteagroup.nl/nl/werken-bij",
-      "checked_at": "2026-12-21T11:17:23.599381Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "CBRE Nederland",
-      "sector": "Vastgoed",
-      "source_url": "https://www.werkenbijcbre.nl/",
-      "checked_at": "2026-12-21T11:17:23.600172Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "JLL Nederland",
-      "sector": "Vastgoed",
-      "source_url": "https://www.jll.nl/nl/carriere",
-      "checked_at": "2026-12-21T11:17:23.600776Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Tata Steel Nederland",
-      "sector": "Industrie",
-      "source_url": "https://www.tatasteeljobs.nl/vacatures",
-      "checked_at": "2026-12-21T11:17:23.601431Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "ThyssenKrupp Veerhaven",
-      "sector": "Industrie",
-      "source_url": "https://www.thyssenkrupp-veerhaven.com/nl/carriere",
-      "checked_at": "2026-12-21T11:17:23.602280Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "DHL Supply Chain",
-      "sector": "Logistiek",
-      "source_url": "https://www.werkenbij-dhl.nl/",
-      "checked_at": "2026-12-21T11:17:24.776843Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Kuehne + Nagel",
-      "sector": "Logistiek",
-      "source_url": "https://jobs.kuehne-nagel.com/",
-      "checked_at": "2026-12-21T11:17:24.777648Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "PostNL",
-      "sector": "Logistiek",
-      "source_url": "https://www.werkenbijpostnl.nl/vacatures",
-      "checked_at": "2026-12-21T11:17:24.778366Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Roland Berger",
-      "sector": "Advies",
-      "source_url": "https://www.rolandberger.com/en/Join/All-Jobs",
-      "checked_at": "2026-12-21T11:17:24.779197Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Berenschot",
-      "sector": "Advies",
-      "source_url": "https://www.werkenbijberenschot.nl/vacatures",
-      "checked_at": "2026-12-21T11:17:24.779941Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Ecorys",
-      "sector": "Advies",
-      "source_url": "https://careers.ecorys.com/en/vacancies",
-      "checked_at": "2026-12-21T11:17:24.780572Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Rebel Group",
-      "sector": "Advies",
-      "source_url": "https://www.rebelgroup.com/careers",
-      "checked_at": "2026-12-21T11:17:24.781275Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Boer & Croon",
-      "sector": "Advies",
-      "source_url": "https://www.boercroon.nl/carrieres/vacatures/",
-      "checked_at": "2026-12-21T11:17:24.782160Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Deloitte (Public/Energy)",
-      "sector": "Advies",
-      "source_url": "https://www.werkenbijdeloitte.nl/",
-      "checked_at": "2026-12-21T11:17:24.782993Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "PwC (Energy & Utilities)",
-      "sector": "Advies",
-      "source_url": "https://www.pwc.nl/nl/carriere.html",
-      "checked_at": "2026-12-21T11:17:24.783772Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "VNO-NCW",
-      "sector": "Overheid",
-      "source_url": "https://www.vno-ncw.nl/vacatures",
-      "checked_at": "2026-12-21T11:17:24.784679Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Objeqtive Recruitment",
-      "sector": "Recruitment",
-      "source_url": "https://www.objeqtive.nl/vacatures.html",
-      "checked_at": "2026-12-21T11:17:24.785383Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "People Select",
-      "sector": "Recruitment",
-      "source_url": "https://peopleselect.nl/vacatures/",
-      "checked_at": "2026-12-21T11:17:24.786216Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "SCM Executives",
-      "sector": "Recruitment",
-      "source_url": "https://scm-executives.nl/vacatures/",
-      "checked_at": "2026-12-21T11:17:24.786882Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Logiprof",
-      "sector": "Recruitment",
-      "source_url": "https://www.logiprof.nl/vacatures/",
-      "checked_at": "2026-12-21T11:17:24.787727Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Top of Minds",
-      "sector": "Recruitment",
-      "source_url": "https://topofminds.com/vacatures/",
-      "checked_at": "2026-12-21T11:17:25.984942Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Michael Page",
-      "sector": "Recruitment",
-      "source_url": "https://www.michaelpage.nl/jobs/energy-natural-resources/netherlands",
-      "checked_at": "2026-12-21T11:17:25.985930Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Brunel Energy",
-      "sector": "Recruitment",
-      "source_url": "https://www.brunel.net/nl-nl/vacatures/energie",
-      "checked_at": "2026-12-21T11:17:25.986699Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Sterling & Holmes",
-      "sector": "Recruitment",
-      "source_url": "https://www.sterlingholmes.com/vacatures/",
-      "checked_at": "2026-12-21T11:17:25.987424Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "NewRoadz",
-      "sector": "Recruitment",
-      "source_url": "https://www.newroadz.nl/vacatures/",
-      "checked_at": "2026-12-21T11:17:25.988285Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Helder Maritiem",
-      "sector": "Recruitment",
-      "source_url": "https://www.heldermaritiem.com/vacatures/",
-      "checked_at": "2026-12-21T11:17:25.989107Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Yacht Executive",
-      "sector": "Recruitment",
-      "source_url": "https://www.yacht.nl/vacatures?vakgebied=directie-en-strategie",
-      "checked_at": "2026-12-21T11:17:25.989765Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Korn Ferry",
-      "sector": "Executive Search",
-      "source_url": "https://jobs.candidate.kornferry.com/jobs",
-      "checked_at": "2026-12-21T11:17:25.990429Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
-      "new_count": 0
-    },
-    {
-      "name": "Egon Zehnder",
-      "sector": "Executive Search",
-      "source_url": "https://www.egonzehnder.com/office/amsterdam",
-      "checked_at": "2026-12-21T11:17:25.991226Z",
-      "status": "error: Browser.new_context: Target page, context or browser has been closed",
-      "vacancies": [],
-      "page_hash": null,
+      "page_hash": "26eba0321a499f7a20f41b576099583d351a8bc5b488b2ff307124b9f1951ecc",
       "new_count": 0
     }
   ]
