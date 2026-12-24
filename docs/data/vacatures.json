@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T11:01:02.639767Z",
-  "partial_run": true,
+  "generated_at": "2026-12-24T11:01:24.358443Z",
+  "partial_run": false,
   "organizations": [
     {
       "name": "Havenbedrijf Rotterdam",
@@ -1181,6 +1181,16 @@
       "new_count": 0
     },
     {
+      "name": "Rebel Group",
+      "sector": "Advies",
+      "source_url": "https://www.rebelgroup.com/careers",
+      "checked_at": "2026-12-24T11:00:52.270170Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "1b732b6ff9c40845552eba12838881183fa8a3f0273dda282dd4a32f9c318108",
+      "new_count": 0
+    },
+    {
       "name": "Boer & Croon",
       "sector": "Advies",
       "source_url": "https://www.boercroon.nl/carrieres/vacatures/",
@@ -1222,6 +1232,16 @@
       "new_count": 0
     },
     {
+      "name": "PwC (Energy & Utilities)",
+      "sector": "Advies",
+      "source_url": "https://www.pwc.nl/nl/carriere.html",
+      "checked_at": "2026-12-24T11:00:56.341907Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "4a32d2859e1c25b717e2341e03747a8df31066815af62f662e1a04abd68709fc",
+      "new_count": 0
+    },
+    {
       "name": "VNO-NCW",
       "sector": "Overheid",
       "source_url": "https://www.vno-ncw.nl/vacatures",
@@ -1249,6 +1269,241 @@
       "status": "error: kon pagina niet laden (Error)",
       "vacancies": [],
       "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "SCM Executives",
+      "sector": "Recruitment",
+      "source_url": "https://scm-executives.nl/vacatures/",
+      "checked_at": "2026-12-24T11:01:02.182960Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Operationeel Directeur",
+          "url": "https://follett.nl/operationeel-directeur/",
+          "is_new": false
+        },
+        {
+          "title": "Directeur Tenergy",
+          "url": "https://follett.nl/directeur-tenergy/",
+          "is_new": false
+        },
+        {
+          "title": "Head of Operations Contract Logistics Benelux",
+          "url": "https://follett.nl/head-of-operations-contract-logistics-benelux/",
+          "is_new": false
+        },
+        {
+          "title": "Directeur Verwerving",
+          "url": "https://follett.nl/directeur-verwerving/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "2713ea095dd138383245e5acc7892c7de6b2d3257923cc07be9e1d60aac04c44",
+      "new_count": 0
+    },
+    {
+      "name": "Logiprof",
+      "sector": "Recruitment",
+      "source_url": "https://www.logiprof.nl/vacatures/",
+      "checked_at": "2026-12-24T11:01:02.638934Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Supply Chain Director",
+          "url": "https://www.logiprof.nl/vacature-supply-chain-coordinator/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "cae47a98d9c5aaccb646b72881e09296d807badc65abca661c12c544c7457612",
+      "new_count": 0
+    },
+    {
+      "name": "Top of Minds",
+      "sector": "Recruitment",
+      "source_url": "https://topofminds.com/vacatures/",
+      "checked_at": "2026-12-24T11:01:05.075665Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "8efe2aa85edab609ac95cccb54df410c300117aa0729c56bd9941fae60048d1b",
+      "new_count": 0
+    },
+    {
+      "name": "Michael Page",
+      "sector": "Recruitment",
+      "source_url": "https://www.michaelpage.nl/jobs/energy-natural-resources/netherlands",
+      "checked_at": "2026-12-24T11:01:07.064829Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Co Managing Director",
+          "url": "https://www.michaelpage.nl/job-detail/co-managing-director-benelux-duurzame-energie/ref/jn-112026-7143154",
+          "is_new": false
+        }
+      ],
+      "page_hash": "7a35c46b4167157f8382d403f0f7de59af05460985ee5fc4d7457f27ceea6c90",
+      "new_count": 0
+    },
+    {
+      "name": "Brunel Energy",
+      "sector": "Recruitment",
+      "source_url": "https://www.brunel.net/nl-nl/vacatures/energie",
+      "checked_at": "2026-12-24T11:01:08.360261Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "286857891d5c24dad2670f72cd9b4c6bccee5d38824f5995cf3b62157e161a26",
+      "new_count": 0
+    },
+    {
+      "name": "Sterling & Holmes",
+      "sector": "Recruitment",
+      "source_url": "https://www.sterlingholmes.com/vacatures/",
+      "checked_at": "2026-12-24T11:01:08.471846Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "b6947eabab3dc0696f29bf28b22f6868ddd960d5ea0d0954035d41b94e5bac12",
+      "new_count": 0
+    },
+    {
+      "name": "NewRoadz",
+      "sector": "Recruitment",
+      "source_url": "https://www.newroadz.nl/vacatures/",
+      "checked_at": "2026-12-24T11:01:10.686973Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "ca590f7ddcb944e766f5bcedaa095290155ba3c0c7734847220a205c4ee8da9a",
+      "new_count": 0
+    },
+    {
+      "name": "Helder Maritiem",
+      "sector": "Recruitment",
+      "source_url": "https://www.heldermaritiem.com/vacatures/",
+      "checked_at": "2026-12-24T11:01:14.702970Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "e1e4e99e5c9170e71198b72357c9b37cae768b77df8357bb3bf980bbca0dc937",
+      "new_count": 0
+    },
+    {
+      "name": "Yacht Executive",
+      "sector": "Recruitment",
+      "source_url": "https://www.yacht.nl/vacatures?vakgebied=directie-en-strategie",
+      "checked_at": "2026-12-24T11:01:15.182098Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "fabf15a444dcb544536d84b31eaa2655e8c3915f7074b0ca4ce967c99b941a2f",
+      "new_count": 0
+    },
+    {
+      "name": "Korn Ferry",
+      "sector": "Executive Search",
+      "source_url": "https://jobs.candidate.kornferry.com/jobs",
+      "checked_at": "2026-12-24T11:01:16.591566Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Chief Medical Officer (Inaugural), Horowitz Children's Hospital - Intermountain Health",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Las-Vegas-Nevada/302559938",
+          "is_new": true
+        },
+        {
+          "title": "Senior Vice President for External Affairs",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Washington-District-of-Columbia/302559936",
+          "is_new": true
+        },
+        {
+          "title": "Blue Square Alliance Against Hate- Senior Vice President, Philanthropy",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Foxborough-Massachusetts/302484077",
+          "is_new": true
+        },
+        {
+          "title": "Vice President, Finance & Divisional Chief Financial Officer, Vanderbilt University Hospital",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Nashville-Tennessee/302484074",
+          "is_new": true
+        },
+        {
+          "title": "Chief Growth Officer",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-San-Mateo-California/301361636",
+          "is_new": true
+        },
+        {
+          "title": "Melvin & Bren Simon Director of the Indianapolis Museum of Art at Newfields",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Indianapolis-Indiana/300988413",
+          "is_new": true
+        },
+        {
+          "title": "System Director, Patient Experience",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Houston-Texas/300966440",
+          "is_new": true
+        },
+        {
+          "title": "Newfields - Chief Financial Officer",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Indianapolis-Indiana/300966438",
+          "is_new": true
+        }
+      ],
+      "page_hash": "2c063f61d5355a9df29a9d14ed26929d0d3c5da351d8df9df2dbf864e80422ed",
+      "new_count": 8
+    },
+    {
+      "name": "Egon Zehnder",
+      "sector": "Executive Search",
+      "source_url": "https://www.egonzehnder.com/office/amsterdam",
+      "checked_at": "2026-12-24T11:01:18.476743Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "CEO Successions",
+          "url": "https://www.egonzehnder.com/what-we-do/ceo-successions",
+          "is_new": false
+        },
+        {
+          "title": "CEO Search",
+          "url": "https://www.egonzehnder.com/what-we-do/ceo-search",
+          "is_new": false
+        },
+        {
+          "title": "Board Directors & Chairs",
+          "url": "https://www.egonzehnder.com/functions/board-directors-chairs",
+          "is_new": false
+        },
+        {
+          "title": "Chief Executive Officers",
+          "url": "https://www.egonzehnder.com/functions/chief-executive-officers",
+          "is_new": false
+        },
+        {
+          "title": "CFO & Audit Chair",
+          "url": "https://www.egonzehnder.com/functions/cfo-audit-chair",
+          "is_new": false
+        },
+        {
+          "title": "Chief AI, Data & Analytics Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-ai-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Information Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-information-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Information Security Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-information-security-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Product Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-product-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Technology Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-technology-officers",
+          "is_new": false
+        }
+      ],
+      "page_hash": "39e999218fca69f53aeb685a1d71cd7bcf5cf0a3af7f6d0cff55ef591f3cf84f",
       "new_count": 0
     }
   ]
