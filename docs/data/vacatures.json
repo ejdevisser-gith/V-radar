@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:40:48.670239Z",
+  "generated_at": "2026-12-26T10:41:03.401562Z",
   "partial_run": true,
   "organizations": [
     {
@@ -329,6 +329,168 @@
       "status": "ok",
       "vacancies": [],
       "page_hash": "146b6cb0615f4d65e68c4f4426fd8d4293fac8ea331f9f3f3b080c2e88c58b0d",
+      "new_count": 0
+    },
+    {
+      "name": "ExxonMobil Rotterdam",
+      "sector": "Energie",
+      "source_url": "https://jobs.exxonmobil.com/",
+      "checked_at": "2026-12-26T10:40:47.617579Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "c966beabd3027e3ee01e033fc6800287bdf297c84f95911b7a35551214b0d988",
+      "new_count": 0
+    },
+    {
+      "name": "Energie Beheer Nederland (EBN)",
+      "sector": "Energie",
+      "source_url": "https://www.ebn.nl/werken-bij-ebn/",
+      "checked_at": "2026-12-26T10:40:48.038704Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "291ab02da3d071feb9c3274eb16f199b16ae9c3e81f8f2891bf629015b9a1c41",
+      "new_count": 0
+    },
+    {
+      "name": "Invest-NL",
+      "sector": "Energie",
+      "source_url": "https://www.invest-nl.nl/werken-bij",
+      "checked_at": "2026-12-26T10:40:48.439877Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "318297a9ae110e80461084ce6ca8b6d57003138ed6b86ab632b26c65ab446376",
+      "new_count": 0
+    },
+    {
+      "name": "Orsted Nederland",
+      "sector": "Energie",
+      "source_url": "https://orsted.nl/over-ons/carriere",
+      "checked_at": "2026-12-26T10:40:48.669249Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "https://policies.google.com/technologies/partner-sites?hl=en",
+          "url": "https://policies.google.com/technologies/partner-sites?hl=en",
+          "is_new": false
+        }
+      ],
+      "page_hash": "6676c79dee02de425b1edbbf6b2b2c6ac2d3edf54a5a6a0d33c193c7f22f3a7b",
+      "new_count": 0
+    },
+    {
+      "name": "TotalEnergies",
+      "sector": "Energie",
+      "source_url": "https://services.totalenergies.nl/over-ons/werken-bij",
+      "checked_at": "2026-12-26T10:40:51.438738Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "9db464e519c2d730c3c93b1e5c4b64d30b29a994dd8396268dc9b8c8df23c72a",
+      "new_count": 0
+    },
+    {
+      "name": "Neptune Energy",
+      "sector": "Energie",
+      "source_url": "https://www.neptuneenergy.com/careers",
+      "checked_at": "2026-12-26T10:40:52.083132Z",
+      "status": "error: kon pagina niet laden (Error)",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "GasTerra",
+      "sector": "Energie",
+      "source_url": "https://www.gasterra.nl/over-ons/werken-bij-gasterra",
+      "checked_at": "2026-12-26T10:40:52.216752Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "8650f6d9bde0a7e467b41be36b392b1332e0fd9f8ac8489d62b06c8f7a5f5a63",
+      "new_count": 0
+    },
+    {
+      "name": "HVC",
+      "sector": "Energie",
+      "source_url": "https://www.werkenbijhvc.nl/",
+      "checked_at": "2026-12-26T10:40:53.375858Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "0be036359da70ef209fc882cafc7a3f4f262758b2bb068fed49e1ec8c451d335",
+      "new_count": 0
+    },
+    {
+      "name": "Nobian",
+      "sector": "Energie",
+      "source_url": "https://www.nobian.com/careers",
+      "checked_at": "2026-12-26T10:40:53.590087Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "97d75956b4451a55166a7afb282eea167455c47bb09aa29dbc6b9c020b436f3a",
+      "new_count": 0
+    },
+    {
+      "name": "Nouryon",
+      "sector": "Energie",
+      "source_url": "https://www.nouryon.com/careers/",
+      "checked_at": "2026-12-26T10:40:55.596532Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Board of directors",
+          "url": "https://www.nouryon.com/about/board-of-directors/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "aecb5e23db9eeabc83043496789006ef321d8b7ba7e94723368c81e361868e12",
+      "new_count": 0
+    },
+    {
+      "name": "Air Liquide",
+      "sector": "Energie",
+      "source_url": "https://www.airliquide.com/careers",
+      "checked_at": "2026-12-26T10:40:56.488963Z",
+      "status": "warning: pagina leeg of geblokkeerd (mogelijk bot-detectie)",
+      "vacancies": [],
+      "page_hash": "cdf8fc4fcf73e0796b0768d925aa42c506add5318adc9247aa7abf2d9ae306d7",
+      "new_count": 0
+    },
+    {
+      "name": "Air Products",
+      "sector": "Energie",
+      "source_url": "https://www.airproducts.com/careers",
+      "checked_at": "2026-12-26T10:40:57.063283Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "addd5fc342534b17de24ab69b44f87a4cf912ea6385219f1e253d709abb6527f",
+      "new_count": 0
+    },
+    {
+      "name": "LyondellBasell",
+      "sector": "Energie",
+      "source_url": "https://www.lyondellbasell.com/en/careers/",
+      "checked_at": "2026-12-26T10:40:58.062255Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "f9d421bdd06b3b252bbce977c01698e0243c5c8380b9982860b4123c92e2ec2b",
+      "new_count": 0
+    },
+    {
+      "name": "OCI Global",
+      "sector": "Energie",
+      "source_url": "https://www.oci-global.com/careers/",
+      "checked_at": "2026-12-26T10:40:58.600756Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "8f6c8c6a347617d852c986757452533351e53beb4d2702dbb3074dfc406e81f5",
+      "new_count": 0
+    },
+    {
+      "name": "Gunvor",
+      "sector": "Energie",
+      "source_url": "https://gunvorgroup.com/careers/",
+      "checked_at": "2026-12-26T10:40:59.360309Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "9bf660e9a12e95ca76d31b530f52c4e69fc49d9c12d919b59c9259fa10555a05",
       "new_count": 0
     }
   ]
