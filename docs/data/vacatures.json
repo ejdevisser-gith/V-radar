@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T12:36:18.162822Z",
-  "partial_run": true,
+  "generated_at": "2026-12-28T12:36:39.036883Z",
+  "partial_run": false,
   "organizations": [
     {
       "name": "Havenbedrijf Rotterdam",
@@ -1221,6 +1221,16 @@
       "new_count": 0
     },
     {
+      "name": "PwC (Energy & Utilities)",
+      "sector": "Advies",
+      "source_url": "https://www.pwc.nl/nl/carriere.html",
+      "checked_at": "2026-12-28T12:36:08.762077Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "a369b96726f29a31c45eb82b958fc7c1365abca6e6c5346b897eaf7d61ddf4bc",
+      "new_count": 0
+    },
+    {
       "name": "VNO-NCW",
       "sector": "Overheid",
       "source_url": "https://www.vno-ncw.nl/vacatures",
@@ -1231,6 +1241,16 @@
       "new_count": 0
     },
     {
+      "name": "Objeqtive Recruitment",
+      "sector": "Recruitment",
+      "source_url": "https://www.objeqtive.nl/vacatures.html",
+      "checked_at": "2026-12-28T12:36:14.324163Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "7033e961a31219753330f67c27814e47ad36413a9bbdec4a79bbfae2de8557e2",
+      "new_count": 0
+    },
+    {
       "name": "People Select",
       "sector": "Recruitment",
       "source_url": "https://peopleselect.nl/vacatures/",
@@ -1238,6 +1258,246 @@
       "status": "ok",
       "vacancies": [],
       "page_hash": "d15b35dc740d35290f33dd4bf1998074addca4fa25ac8e4db914d39433ada058",
+      "new_count": 0
+    },
+    {
+      "name": "SCM Executives",
+      "sector": "Recruitment",
+      "source_url": "https://scm-executives.nl/vacatures/",
+      "checked_at": "2026-12-28T12:36:16.083362Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Operationeel Directeur",
+          "url": "https://follett.nl/operationeel-directeur/",
+          "is_new": false
+        },
+        {
+          "title": "Directeur Tenergy",
+          "url": "https://follett.nl/directeur-tenergy/",
+          "is_new": false
+        },
+        {
+          "title": "Head of Operations Contract Logistics Benelux",
+          "url": "https://follett.nl/head-of-operations-contract-logistics-benelux/",
+          "is_new": false
+        },
+        {
+          "title": "Directeur Verwerving",
+          "url": "https://follett.nl/directeur-verwerving/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "dd41f36a19029fface9cbfe3f981b29be4d33210733483148789eb68f09996bd",
+      "new_count": 0
+    },
+    {
+      "name": "Logiprof",
+      "sector": "Recruitment",
+      "source_url": "https://www.logiprof.nl/vacatures/",
+      "checked_at": "2026-12-28T12:36:18.160633Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Supply Chain Director",
+          "url": "https://www.logiprof.nl/vacature-supply-chain-coordinator/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "55b11a4d2b652fe0fcfc45bd811bcfbb6f480b114153f9e111f33ad258740de1",
+      "new_count": 0
+    },
+    {
+      "name": "Top of Minds",
+      "sector": "Recruitment",
+      "source_url": "https://topofminds.com/vacatures/",
+      "checked_at": "2026-12-28T12:36:19.935236Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "6043345c61e33ac0cc658770d2247e8924b8a7b77e8f62cf4fa5c0f106c62fd4",
+      "new_count": 0
+    },
+    {
+      "name": "Michael Page",
+      "sector": "Recruitment",
+      "source_url": "https://www.michaelpage.nl/jobs/energy-natural-resources/netherlands",
+      "checked_at": "2026-12-28T12:36:23.211723Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Co Managing Director",
+          "url": "https://www.michaelpage.nl/job-detail/co-managing-director-benelux-duurzame-energie/ref/jn-112026-7143154",
+          "is_new": false
+        }
+      ],
+      "page_hash": "c261d5359dcbb4361dac38e5a1ab66e8c62bf47b90c1ed4760cb1c82b6c59207",
+      "new_count": 0
+    },
+    {
+      "name": "Brunel Energy",
+      "sector": "Recruitment",
+      "source_url": "https://www.brunel.net/nl-nl/vacatures/energie",
+      "checked_at": "2026-12-28T12:36:23.283174Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "a979d699e0d1897f43289ade92ba894cbe0d72f512f8a3d869d82d221591d8a1",
+      "new_count": 0
+    },
+    {
+      "name": "Sterling & Holmes",
+      "sector": "Recruitment",
+      "source_url": "https://www.sterlingholmes.com/vacatures/",
+      "checked_at": "2026-12-28T12:36:23.502035Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "57a8c1a55cf1531e8ab2f8836d1b9f02399b9d6f934cbe4d9258b9f8e3484f2a",
+      "new_count": 0
+    },
+    {
+      "name": "NewRoadz",
+      "sector": "Recruitment",
+      "source_url": "https://www.newroadz.nl/vacatures/",
+      "checked_at": "2026-12-28T12:36:25.546450Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "739d0e64199f20d0d3400ac19762acd25b663dbd066b35e696af6270643d236f",
+      "new_count": 0
+    },
+    {
+      "name": "Helder Maritiem",
+      "sector": "Recruitment",
+      "source_url": "https://www.heldermaritiem.com/vacatures/",
+      "checked_at": "2026-12-28T12:36:30.049119Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "e1e4e99e5c9170e71198b72357c9b37cae768b77df8357bb3bf980bbca0dc937",
+      "new_count": 0
+    },
+    {
+      "name": "Yacht Executive",
+      "sector": "Recruitment",
+      "source_url": "https://www.yacht.nl/vacatures?vakgebied=directie-en-strategie",
+      "checked_at": "2026-12-28T12:36:30.178539Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "8c9002df5ba70c03b9363946bc2b7eb33a5931a93af8260b81e505370d51da12",
+      "new_count": 0
+    },
+    {
+      "name": "Korn Ferry",
+      "sector": "Executive Search",
+      "source_url": "https://jobs.candidate.kornferry.com/jobs",
+      "checked_at": "2026-12-28T12:36:31.885415Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Desert Research Institute - Vice President for Research",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Las-Vegas-Nevada/287734266",
+          "is_new": false
+        },
+        {
+          "title": "Chief Medical Officer (Inaugural), Horowitz Children's Hospital - Intermountain Health",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Las-Vegas-Nevada/302559938",
+          "is_new": false
+        },
+        {
+          "title": "Senior Vice President for External Affairs",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Washington-District-of-Columbia/302559936",
+          "is_new": false
+        },
+        {
+          "title": "Blue Square Alliance Against Hate- Senior Vice President, Philanthropy",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Foxborough-Massachusetts/302484077",
+          "is_new": false
+        },
+        {
+          "title": "Vice President, Finance & Divisional Chief Financial Officer, Vanderbilt University Hospital",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Nashville-Tennessee/302484074",
+          "is_new": false
+        },
+        {
+          "title": "Chief Growth Officer",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-San-Mateo-California/301361636",
+          "is_new": false
+        },
+        {
+          "title": "Melvin & Bren Simon Director of the Indianapolis Museum of Art at Newfields",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Indianapolis-Indiana/300988413",
+          "is_new": false
+        },
+        {
+          "title": "System Director, Patient Experience",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Houston-Texas/300966440",
+          "is_new": false
+        },
+        {
+          "title": "Newfields - Chief Financial Officer",
+          "url": "https://jobs.candidate.kornferry.com/job/Korn-Ferry-Executive-Search-Indianapolis-Indiana/300966438",
+          "is_new": false
+        }
+      ],
+      "page_hash": "8cc7eee5de8adfff77243a77176150d8c684f3921a6d84e49d78c4d2496ce379",
+      "new_count": 0
+    },
+    {
+      "name": "Egon Zehnder",
+      "sector": "Executive Search",
+      "source_url": "https://www.egonzehnder.com/office/amsterdam",
+      "checked_at": "2026-12-28T12:36:33.021311Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "CEO Successions",
+          "url": "https://www.egonzehnder.com/what-we-do/ceo-successions",
+          "is_new": false
+        },
+        {
+          "title": "CEO Search",
+          "url": "https://www.egonzehnder.com/what-we-do/ceo-search",
+          "is_new": false
+        },
+        {
+          "title": "Board Directors & Chairs",
+          "url": "https://www.egonzehnder.com/functions/board-directors-chairs",
+          "is_new": false
+        },
+        {
+          "title": "Chief Executive Officers",
+          "url": "https://www.egonzehnder.com/functions/chief-executive-officers",
+          "is_new": false
+        },
+        {
+          "title": "CFO & Audit Chair",
+          "url": "https://www.egonzehnder.com/functions/cfo-audit-chair",
+          "is_new": false
+        },
+        {
+          "title": "Chief AI, Data & Analytics Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-ai-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Information Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-information-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Information Security Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-information-security-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Product Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-product-officers",
+          "is_new": false
+        },
+        {
+          "title": "Chief Technology Officers",
+          "url": "https://www.egonzehnder.com/functions/technology-officers/chief-technology-officers",
+          "is_new": false
+        }
+      ],
+      "page_hash": "498f130625ddb2e2dabdf8fc8ede3cf0366e94b53a65522e8a934bdb82c3be50",
       "new_count": 0
     }
   ]
