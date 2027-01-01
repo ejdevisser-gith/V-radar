@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:55:47.761616Z",
+  "generated_at": "2027-01-01T11:56:04.460638Z",
   "partial_run": true,
   "organizations": [
     {
@@ -479,6 +479,16 @@
       "new_count": 0
     },
     {
+      "name": "Neste",
+      "sector": "Energie",
+      "source_url": "https://www.neste.com/about-neste/careers",
+      "checked_at": "2027-01-01T11:55:43.620380Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "e049b116046417abcbdf2f340687be3654c93dd969d97faa63eaf4fab2bfdd76",
+      "new_count": 0
+    },
+    {
       "name": "Gunvor",
       "sector": "Energie",
       "source_url": "https://gunvorgroup.com/careers/",
@@ -486,6 +496,163 @@
       "status": "ok",
       "vacancies": [],
       "page_hash": "21113c8cb5f1b40137c107e9214dd91f25f110046564d3679db7639d3a31d8bd",
+      "new_count": 0
+    },
+    {
+      "name": "Vitol",
+      "sector": "Energie",
+      "source_url": "https://www.vitol.com/careers/",
+      "checked_at": "2027-01-01T11:55:46.536970Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "061db1e6dabc7897025d0aae12f21277a83f093c15bc76a0e5ce7d08f25a7d8e",
+      "new_count": 0
+    },
+    {
+      "name": "Trafigura",
+      "sector": "Energie",
+      "source_url": "https://www.trafigura.com/careers/",
+      "checked_at": "2027-01-01T11:55:47.158358Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Trafigura appoints Helio Cumbi as Executive Director, Mozambique",
+          "url": "https://www.trafigura.com/news-and-insights/press-releases/2026/trafigura-appoints-helio-cumbi-as-executive-director-mozambique/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "3b257e37209bef6854c2cc4f8b12bb57c0275117679bbf6927c332d155a7f059",
+      "new_count": 0
+    },
+    {
+      "name": "Provincie Noord-Holland",
+      "sector": "Overheid",
+      "source_url": "https://www.noord-holland.nl/Werken_bij",
+      "checked_at": "2027-01-01T11:55:47.760578Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "bf416bce4bc7dceabcb4e96537a7a835a71866a426ddf02d023e54b778fcceb6",
+      "new_count": 0
+    },
+    {
+      "name": "Provincie Zuid-Holland",
+      "sector": "Overheid",
+      "source_url": "https://www.zuid-holland.nl/over-ons/werken-bij",
+      "checked_at": "2027-01-01T11:55:50.181974Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Provinciaal archief",
+          "url": "https://www.zuid-holland.nl/actueel/provinciaal-archief/",
+          "is_new": false
+        },
+        {
+          "title": "Archief website\n(opent in nieuw venster)",
+          "url": "https://zuidholland.archiefweb.eu/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "3c1821b461128e3c03cba0c9bde5279c9a93ea1177375400a623c38af63c9d28",
+      "new_count": 0
+    },
+    {
+      "name": "Rijkswaterstaat",
+      "sector": "Overheid",
+      "source_url": "https://werkenbij.rijkswaterstaat.nl/vacatures",
+      "checked_at": "2027-01-01T11:55:51.786655Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "1988e922aa64b91020ce040060e23987bc1f98291583fbe652aa6686381eae69",
+      "new_count": 0
+    },
+    {
+      "name": "Rijksvastgoedbedrijf",
+      "sector": "Overheid",
+      "source_url": "https://www.biedt-ruimte.nl/vacatures",
+      "checked_at": "2027-01-01T11:55:52.050229Z",
+      "status": "error: kon pagina niet laden (Error)",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "InnovationQuarter (ROM)",
+      "sector": "Overheid",
+      "source_url": "https://www.innovationquarter.nl/werken-bij/",
+      "checked_at": "2027-01-01T11:55:52.110182Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "aa22aac4e288b971b682316790bb61a2a3bc0c31d1ce8274c9ea7703e8553c76",
+      "new_count": 0
+    },
+    {
+      "name": "ROM InWest",
+      "sector": "Overheid",
+      "source_url": "https://rominwest.nl/over-ons/vacatures/",
+      "checked_at": "2027-01-01T11:55:52.185337Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "3ccf6d8154cba632d171c921bb720dd3b439d89badd21ad91fc4cd1a2ea33e6e",
+      "new_count": 0
+    },
+    {
+      "name": "ROM Utrecht Region",
+      "sector": "Overheid",
+      "source_url": "https://www.romutrechtregion.nl/over-ons/vacatures/",
+      "checked_at": "2027-01-01T11:55:55.865389Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "e4a9b7473a4c97b60057aebf5617834d51a0f842485ce2d4a499c24f7fb769e5",
+      "new_count": 0
+    },
+    {
+      "name": "Gemeente Rotterdam (Stadsontwikkeling)",
+      "sector": "Overheid",
+      "source_url": "https://www.werkenvoorrotterdam.nl/vacatures",
+      "checked_at": "2027-01-01T11:55:55.890325Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "27060b411a9d32e22deb294d6d78744c46a216816e7c14075059f93b3c1aabd4",
+      "new_count": 0
+    },
+    {
+      "name": "Gemeente Amsterdam (Grond & Ontwikkeling)",
+      "sector": "Overheid",
+      "source_url": "https://werkenbij.amsterdam.nl/vacatures",
+      "checked_at": "2027-01-01T11:55:56.253704Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "cd6673c6e7571718ba80eb347cafd78904bc6187728f249273db762936822cab",
+      "new_count": 0
+    },
+    {
+      "name": "Gemeente Den Haag",
+      "sector": "Overheid",
+      "source_url": "https://www.werkenbijdenhaag.nl/vacatures",
+      "checked_at": "2027-01-01T11:56:00.283836Z",
+      "status": "error: kon pagina niet laden (Error)",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "Metropoolregio Rotterdam Den Haag (MRDH)",
+      "sector": "Overheid",
+      "source_url": "https://mrdh.nl/vacatures",
+      "checked_at": "2027-01-01T11:56:01.207133Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "5829a5342dc2cbe78fddbaef4a4f71c30ef4a27b833ef9a9f41e622996aa6697",
+      "new_count": 0
+    },
+    {
+      "name": "Waterschap Amstel, Gooi en Vecht",
+      "sector": "Overheid",
+      "source_url": "https://www.waterschap-agv.nl/over-ons/werken-bij-ons/",
+      "checked_at": "2027-01-01T11:56:02.798119Z",
+      "status": "error: kon pagina niet laden (Error)",
+      "vacancies": [],
+      "page_hash": null,
       "new_count": 0
     }
   ]
