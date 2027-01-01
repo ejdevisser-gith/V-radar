@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:55:20.304338Z",
+  "generated_at": "2027-01-01T11:55:34.969500Z",
   "partial_run": true,
   "organizations": [
     {
@@ -150,6 +150,180 @@
       "status": "ok",
       "vacancies": [],
       "page_hash": "c642ef6df6ea525df4141b7b9f421d741b4dfd0368a25c82f352af0e0e8468bd",
+      "new_count": 0
+    },
+    {
+      "name": "DFDS Seaways",
+      "sector": "Maritiem",
+      "source_url": "https://www.dfds.com/en/about/jobs",
+      "checked_at": "2027-01-01T11:55:17.603483Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "5f4733ab95c0996ffb58e5212b5ae968410f97c4887d64bf291578dde7afb2b6",
+      "new_count": 0
+    },
+    {
+      "name": "Samskip",
+      "sector": "Maritiem",
+      "source_url": "https://www.samskip.com/careers/",
+      "checked_at": "2027-01-01T11:55:18.162015Z",
+      "status": "warning: pagina leeg of geblokkeerd (mogelijk bot-detectie)",
+      "vacancies": [],
+      "page_hash": "b5368cc5ef063c60489b951e65d8adc5b0690d930d3ed7eb1b080cf0087ba15f",
+      "new_count": 0
+    },
+    {
+      "name": "C. Steinweg Group",
+      "sector": "Maritiem",
+      "source_url": "https://www.steinweg.com/careers/",
+      "checked_at": "2027-01-01T11:55:18.533904Z",
+      "status": "warning: pagina leeg of geblokkeerd (mogelijk bot-detectie)",
+      "vacancies": [],
+      "page_hash": "a9461cf883ae83d8231095088fe310a3dfc513b1e20c66f7a2f5c1afc2dd51a2",
+      "new_count": 0
+    },
+    {
+      "name": "Verbrugge Terminals",
+      "sector": "Maritiem",
+      "source_url": "https://www.verbruggeinternational.com/nl/werken-bij",
+      "checked_at": "2027-01-01T11:55:20.303601Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "f213c2b5531483a050a13e4b8f88dcaa335f9ef837466486fe9c0e0cc1cc1c90",
+      "new_count": 0
+    },
+    {
+      "name": "Zeehaven IJmuiden",
+      "sector": "Maritiem",
+      "source_url": "https://www.zeehaven.nl/nl/over-ons/vacatures/",
+      "checked_at": "2027-01-01T11:55:21.652871Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Algemeen Directeur Zeehaven zwaait af",
+          "url": "https://zeehaven.nl/algemeen-directeur-zeehaven-zwaait-af/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "f55c00773bc721f3630510856555b8bbbba0d8c41fbda22c6e8d65ce91767298",
+      "new_count": 0
+    },
+    {
+      "name": "Gasunie",
+      "sector": "Energie",
+      "source_url": "https://www.werkenbijgasunie.nl/vacatures",
+      "checked_at": "2027-01-01T11:55:21.680531Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "a5092d5dc9bbdd9e5fe8ab64e0a6d0c42eeadf99d234d399b96f0067cc46a057",
+      "new_count": 0
+    },
+    {
+      "name": "TenneT",
+      "sector": "Energie",
+      "source_url": "https://www.werkenbijtennet.nl/vacatures",
+      "checked_at": "2027-01-01T11:55:21.712372Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "35c8e4aaa4be44786cf5f6eee8c0f295aa41550867a6f1affcc937709bb1067a",
+      "new_count": 0
+    },
+    {
+      "name": "Alliander",
+      "sector": "Energie",
+      "source_url": "https://www.werkenbijalliander.com/vacatures",
+      "checked_at": "2027-01-01T11:55:24.814074Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "d060c73697b6e7fabf62fb9da197ee4a8106eb567b9f0711ad0153622a22d0ec",
+      "new_count": 0
+    },
+    {
+      "name": "Stedin",
+      "sector": "Energie",
+      "source_url": "https://www.werkenbijstedin.net/vacatures",
+      "checked_at": "2027-01-01T11:55:27.517319Z",
+      "status": "warning: pagina leeg of geblokkeerd (mogelijk bot-detectie)",
+      "vacancies": [],
+      "page_hash": "389fc4c844d2da787de0510df7eae76e684d813ba10a820196b53da76bf9ef41",
+      "new_count": 0
+    },
+    {
+      "name": "Eneco",
+      "sector": "Energie",
+      "source_url": "https://www.werkenbijeneco.nl/vacatures",
+      "checked_at": "2027-01-01T11:55:27.844115Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "CTO Office & Partner Management",
+          "url": "https://www.werkenbijeneco.nl/tech/cto-office-and-partner-management",
+          "is_new": false
+        }
+      ],
+      "page_hash": "51b3c604e0279461fb9a456ebe2393123a432a2ab6a6eddd3b14b6128cffbfe7",
+      "new_count": 0
+    },
+    {
+      "name": "Vattenfall Nederland",
+      "sector": "Energie",
+      "source_url": "https://www.werkenbijvattenfall.nl/vacatures",
+      "checked_at": "2027-01-01T11:55:29.397394Z",
+      "status": "error: kon pagina niet laden (Error)",
+      "vacancies": [],
+      "page_hash": null,
+      "new_count": 0
+    },
+    {
+      "name": "RWE Nederland",
+      "sector": "Energie",
+      "source_url": "https://www.rwe.com/en/careers-and-jobs/",
+      "checked_at": "2027-01-01T11:55:29.533701Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Contact and service\n\nFind the right contact partner\n\nAll contact partners",
+          "url": "https://www.rwe.com/en/contact-services/",
+          "is_new": false
+        }
+      ],
+      "page_hash": "62776b762a1528e614f76bc61926b54be824486d96d33560449f5efa52b30889",
+      "new_count": 0
+    },
+    {
+      "name": "Uniper Benelux",
+      "sector": "Energie",
+      "source_url": "https://www.uniper.energy/nederland/carriere",
+      "checked_at": "2027-01-01T11:55:30.038764Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "d5ecdbab9ad24f9843c29ef282f86db9d575d21a9d49bc56a38efb9485b85757",
+      "new_count": 0
+    },
+    {
+      "name": "Shell Nederland",
+      "sector": "Energie",
+      "source_url": "https://www.shell.nl/careers.html",
+      "checked_at": "2027-01-01T11:55:30.403831Z",
+      "status": "ok",
+      "vacancies": [
+        {
+          "title": "Direct naar de hoofd inhoud",
+          "url": "https://www.shell.nl/over-ons/carrieres.html#main",
+          "is_new": false
+        }
+      ],
+      "page_hash": "4e35a7106e39ef679797d0427b518b6e20488055d25d118c0e9ea6fce9fc63ce",
+      "new_count": 0
+    },
+    {
+      "name": "BP Nederland",
+      "sector": "Energie",
+      "source_url": "https://www.bp.com/nl_nl/netherlands/home/werken-bij-bp.html",
+      "checked_at": "2027-01-01T11:55:31.423892Z",
+      "status": "ok",
+      "vacancies": [],
+      "page_hash": "e04a97affce148485ab78dbcfa194414eccfd7822e4d3151217e9e0ab1eef250",
       "new_count": 0
     }
   ]
